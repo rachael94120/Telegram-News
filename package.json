@@ -1,0 +1,16 @@
+{
+  "name": "telegram-news-translation-bot",
+  "version": "1.0.0",
+  "description": "A Telegram news translation bot with Telegram-based status and configuration commands.",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "login:telegram": "node telegram-login.js",
+    "check": "node --check main.js && node --check config.js"
+  },
+  "dependencies": {
+    "input": "^1.0.1",
+    "sqlite3": "^6.0.1",
+    "telegram": "^2.26.22"
+  }
+}

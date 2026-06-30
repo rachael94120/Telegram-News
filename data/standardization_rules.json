@@ -1,0 +1,5026 @@
+[
+  {
+    "english": "10x Genomics",
+    "korean": "10x 지노믹스"
+  },
+  {
+    "english": "3M",
+    "korean": "3M"
+  },
+  {
+    "english": "Abbott Laboratories",
+    "korean": "애보트 래버러토리스"
+  },
+  {
+    "english": "AbbVie",
+    "korean": "애브비"
+  },
+  {
+    "english": "Abdel Fattah el-Sisi",
+    "korean": "압델 파타 엘시시"
+  },
+  {
+    "english": "Abe",
+    "korean": "아베"
+  },
+  {
+    "english": "Abe Shinzo",
+    "korean": "아베 신조"
+  },
+  {
+    "english": "Abiy Ahmed",
+    "korean": "아비 아흐메드"
+  },
+  {
+    "english": "Abu Dhabi",
+    "korean": "아부다비"
+  },
+  {
+    "english": "Accenture",
+    "korean": "액센츄어"
+  },
+  {
+    "english": "Ackman",
+    "korean": "애크먼"
+  },
+  {
+    "english": "Adam Schiff",
+    "korean": "애덤 시프"
+  },
+  {
+    "english": "Adidas",
+    "korean": "아디다스"
+  },
+  {
+    "english": "ADNOC",
+    "korean": "ADNOC"
+  },
+  {
+    "english": "Adobe",
+    "korean": "어도비"
+  },
+  {
+    "english": "Adriana Kugler",
+    "korean": "아드리아나 쿠글러"
+  },
+  {
+    "english": "Advanced Micro Devices",
+    "korean": "AMD"
+  },
+  {
+    "english": "Adyen",
+    "korean": "아디엔"
+  },
+  {
+    "english": "Affirm",
+    "korean": "어펌"
+  },
+  {
+    "english": "Agilent Technologies",
+    "korean": "애질런트 테크놀로지스"
+  },
+  {
+    "english": "Agricultural Bank of China",
+    "korean": "중국농업은행"
+  },
+  {
+    "english": "Agustin Carstens",
+    "korean": "아구스틴 카르스텐스"
+  },
+  {
+    "english": "Ahold Delhaize",
+    "korean": "아홀드 델하이즈"
+  },
+  {
+    "english": "Aidan Gomez",
+    "korean": "에이단 고메즈"
+  },
+  {
+    "english": "Air Products and Chemicals",
+    "korean": "에어 프로덕츠 앤 케미컬즈"
+  },
+  {
+    "english": "Airbnb",
+    "korean": "에어비앤비"
+  },
+  {
+    "english": "Airbus",
+    "korean": "에어버스"
+  },
+  {
+    "english": "Ajay Banga",
+    "korean": "아제이 방가"
+  },
+  {
+    "english": "Akio Toyoda",
+    "korean": "토요다 아키오"
+  },
+  {
+    "english": "Akira Amari",
+    "korean": "아마리 아키라"
+  },
+  {
+    "english": "Alar Karis",
+    "korean": "알라르 카리스"
+  },
+  {
+    "english": "Albert Bourla",
+    "korean": "앨버트 불라"
+  },
+  {
+    "english": "Alberto Musalem",
+    "korean": "알베르토 무살렘"
+  },
+  {
+    "english": "Albertsons",
+    "korean": "앨버트슨"
+  },
+  {
+    "english": "Aldi",
+    "korean": "알디"
+  },
+  {
+    "english": "Alex Karp",
+    "korean": "알렉스 카프"
+  },
+  {
+    "english": "Alexander De Croo",
+    "korean": "알렉산더 더 크로"
+  },
+  {
+    "english": "Alexandr",
+    "korean": "알렉산드르"
+  },
+  {
+    "english": "Alexandria Ocasio-Cortez",
+    "korean": "알렉산드리아 오카시오-코르테스"
+  },
+  {
+    "english": "Ali Khamenei",
+    "korean": "알리 하메네이"
+  },
+  {
+    "english": "Alibaba",
+    "korean": "알리바바"
+  },
+  {
+    "english": "Alibaba Group",
+    "korean": "알리바바 그룹"
+  },
+  {
+    "english": "Alice Walton",
+    "korean": "앨리스 월튼"
+  },
+  {
+    "english": "Align Technology",
+    "korean": "얼라인 테크놀로지"
+  },
+  {
+    "english": "Allianz",
+    "korean": "알리안츠"
+  },
+  {
+    "english": "Ally Financial",
+    "korean": "얼라이 파이낸셜"
+  },
+  {
+    "english": "Alnylam Pharmaceuticals",
+    "korean": "앨나일람 파마슈티컬스"
+  },
+  {
+    "english": "Alphabet",
+    "korean": "알파벳"
+  },
+  {
+    "english": "Altman",
+    "korean": "알트먼"
+  },
+  {
+    "english": "Altria Group",
+    "korean": "알트리아 그룹"
+  },
+  {
+    "english": "Amancio Ortega",
+    "korean": "아만시오 오르테가"
+  },
+  {
+    "english": "Amari",
+    "korean": "아마리"
+  },
+  {
+    "english": "Amazon",
+    "korean": "아마존"
+  },
+  {
+    "english": "Ambarella",
+    "korean": "암바렐라"
+  },
+  {
+    "english": "AMD",
+    "korean": "AMD"
+  },
+  {
+    "english": "American Electric Power",
+    "korean": "아메리칸 일렉트릭 파워"
+  },
+  {
+    "english": "American Express",
+    "korean": "아메리칸 익스프레스"
+  },
+  {
+    "english": "American Tower",
+    "korean": "아메리칸 타워"
+  },
+  {
+    "english": "Amgen",
+    "korean": "암젠"
+  },
+  {
+    "english": "Amphenol",
+    "korean": "암페놀"
+  },
+  {
+    "english": "Amsterdam",
+    "korean": "암스테르담"
+  },
+  {
+    "english": "Amy Klobuchar",
+    "korean": "에이미 클로버샤"
+  },
+  {
+    "english": "Analog Devices",
+    "korean": "아날로그 디바이스"
+  },
+  {
+    "english": "Andrej Karpathy",
+    "korean": "안드레이 카파시"
+  },
+  {
+    "english": "Andrew Bailey",
+    "korean": "앤드루 베일리"
+  },
+  {
+    "english": "Andrew Ng",
+    "korean": "앤드류 응"
+  },
+  {
+    "english": "Andrzej Duda",
+    "korean": "안제이 두다"
+  },
+  {
+    "english": "Andy Beshear",
+    "korean": "앤디 베시어"
+  },
+  {
+    "english": "Andy Jassy",
+    "korean": "앤디 재시"
+  },
+  {
+    "english": "Angus King",
+    "korean": "앵거스 킹"
+  },
+  {
+    "english": "Annalena Baerbock",
+    "korean": "아날레나 배어복"
+  },
+  {
+    "english": "Anthony Albanese",
+    "korean": "앤서니 앨버니지"
+  },
+  {
+    "english": "Anthropic",
+    "korean": "엔트로픽"
+  },
+  {
+    "english": "António Costa",
+    "korean": "안토니우 코스타"
+  },
+  {
+    "english": "António Guterres",
+    "korean": "안토니우 구테흐스"
+  },
+  {
+    "english": "Antonio Neri",
+    "korean": "안토니오 네리"
+  },
+  {
+    "english": "Antony Blinken",
+    "korean": "앤서니 블링컨"
+  },
+  {
+    "english": "Anwar Ibrahim",
+    "korean": "안와르 이브라힘"
+  },
+  {
+    "english": "Aon",
+    "korean": "에이온"
+  },
+  {
+    "english": "Apollo Global Management",
+    "korean": "아폴로 글로벌 매니지먼트"
+  },
+  {
+    "english": "Apple",
+    "korean": "애플"
+  },
+  {
+    "english": "Applied Materials",
+    "korean": "어플라이드 머티어리얼즈"
+  },
+  {
+    "english": "AppLovin",
+    "korean": "앱러빈"
+  },
+  {
+    "english": "Aptiv",
+    "korean": "앱티브"
+  },
+  {
+    "english": "Araghchi",
+    "korean": "아라그치"
+  },
+  {
+    "english": "Aramco",
+    "korean": "아람코"
+  },
+  {
+    "english": "Aravind",
+    "korean": "아라빈드"
+  },
+  {
+    "english": "Archer Aviation",
+    "korean": "아처 에비에이션"
+  },
+  {
+    "english": "Arista Networks",
+    "korean": "아리스타 네트웍스"
+  },
+  {
+    "english": "Arm Holdings",
+    "korean": "Arm 홀딩스"
+  },
+  {
+    "english": "Arthur Mensch",
+    "korean": "아르튀르 망쉬"
+  },
+  {
+    "english": "Arvind Krishna",
+    "korean": "아르빈드 크리슈나"
+  },
+  {
+    "english": "Asana",
+    "korean": "아사나"
+  },
+  {
+    "english": "Ashley Moody",
+    "korean": "애슐리 무디"
+  },
+  {
+    "english": "ASML",
+    "korean": "ASML"
+  },
+  {
+    "english": "Aso",
+    "korean": "아소"
+  },
+  {
+    "english": "Aso Taro",
+    "korean": "아소 다로"
+  },
+  {
+    "english": "Aston Martin",
+    "korean": "애스턴 마틴"
+  },
+  {
+    "english": "AstraZeneca",
+    "korean": "아스트라제네카"
+  },
+  {
+    "english": "Athens",
+    "korean": "아테네"
+  },
+  {
+    "english": "Atlanta",
+    "korean": "애틀랜타"
+  },
+  {
+    "english": "Austan Goolsbee",
+    "korean": "오스탄 굴스비"
+  },
+  {
+    "english": "Austin",
+    "korean": "오스틴"
+  },
+  {
+    "english": "Autoliv",
+    "korean": "오토리브"
+  },
+  {
+    "english": "Automatic Data Processing",
+    "korean": "ADP"
+  },
+  {
+    "english": "AutoZone",
+    "korean": "오토존"
+  },
+  {
+    "english": "Ava Labs",
+    "korean": "아바 랩스"
+  },
+  {
+    "english": "AXA",
+    "korean": "AXA"
+  },
+  {
+    "english": "Ayanna Pressley",
+    "korean": "아야나 프레슬리"
+  },
+  {
+    "english": "Baidu",
+    "korean": "바이두"
+  },
+  {
+    "english": "Bailey",
+    "korean": "베일리"
+  },
+  {
+    "english": "Bang Si-hyuk",
+    "korean": "방시혁"
+  },
+  {
+    "english": "Bangalore",
+    "korean": "벵갈루루"
+  },
+  {
+    "english": "Bangkok",
+    "korean": "방콕"
+  },
+  {
+    "english": "Bank of America",
+    "korean": "뱅크 오브 아메리카"
+  },
+  {
+    "english": "Bank of China",
+    "korean": "중국은행"
+  },
+  {
+    "english": "Bank of New York Mellon",
+    "korean": "BNY 멜론"
+  },
+  {
+    "english": "Barack",
+    "korean": "버락"
+  },
+  {
+    "english": "Barack Obama",
+    "korean": "버락 오바마"
+  },
+  {
+    "english": "Barcelona",
+    "korean": "바르셀로나"
+  },
+  {
+    "english": "Barclays",
+    "korean": "바클레이스"
+  },
+  {
+    "english": "Barkin",
+    "korean": "바킨"
+  },
+  {
+    "english": "Barry Silbert",
+    "korean": "배리 실버트"
+  },
+  {
+    "english": "Becton, Dickinson",
+    "korean": "벡톤 디킨슨"
+  },
+  {
+    "english": "Beijing",
+    "korean": "베이징"
+  },
+  {
+    "english": "Ben Ray Luján",
+    "korean": "벤 레이 루한"
+  },
+  {
+    "english": "Ben Silbermann",
+    "korean": "벤 실버만"
+  },
+  {
+    "english": "Benjamin Netanyahu",
+    "korean": "베냐민 네타냐후"
+  },
+  {
+    "english": "Benny Gantz",
+    "korean": "베니 간츠"
+  },
+  {
+    "english": "Berkshire Hathaway",
+    "korean": "버크셔 해서웨이"
+  },
+  {
+    "english": "Berlin",
+    "korean": "베를린"
+  },
+  {
+    "english": "Bernard Arnault",
+    "korean": "베르나르 아르노"
+  },
+  {
+    "english": "Bernie Sanders",
+    "korean": "버니 샌더스"
+  },
+  {
+    "english": "Bessent",
+    "korean": "베센트"
+  },
+  {
+    "english": "Best Buy",
+    "korean": "베스트바이"
+  },
+  {
+    "english": "Beth Hammack",
+    "korean": "베스 해맥"
+  },
+  {
+    "english": "Bharti Airtel",
+    "korean": "바르티 에어텔"
+  },
+  {
+    "english": "BHP",
+    "korean": "BHP"
+  },
+  {
+    "english": "BHP Group",
+    "korean": "BHP 그룹"
+  },
+  {
+    "english": "Bibi",
+    "korean": "비비"
+  },
+  {
+    "english": "Biden",
+    "korean": "바이든"
+  },
+  {
+    "english": "Bill Ackman",
+    "korean": "빌 애크먼"
+  },
+  {
+    "english": "Bill Cassidy",
+    "korean": "빌 캐시디"
+  },
+  {
+    "english": "Bill Gates",
+    "korean": "빌 게이츠"
+  },
+  {
+    "english": "Bill.com",
+    "korean": "빌닷컴"
+  },
+  {
+    "english": "Binance",
+    "korean": "바이낸스"
+  },
+  {
+    "english": "Bio-Rad",
+    "korean": "바이오래드"
+  },
+  {
+    "english": "Biogen",
+    "korean": "바이오젠"
+  },
+  {
+    "english": "BioNTech",
+    "korean": "바이오엔텍"
+  },
+  {
+    "english": "BIS",
+    "korean": "BIS"
+  },
+  {
+    "english": "BitMEX",
+    "korean": "비트멕스"
+  },
+  {
+    "english": "BlackRock",
+    "korean": "블랙록"
+  },
+  {
+    "english": "Blackstone",
+    "korean": "블랙스톤"
+  },
+  {
+    "english": "Block",
+    "korean": "블록"
+  },
+  {
+    "english": "Blue Origin",
+    "korean": "블루 오리진"
+  },
+  {
+    "english": "Blue Owl Capital",
+    "korean": "블루 아울 캐피탈"
+  },
+  {
+    "english": "BMW",
+    "korean": "BMW"
+  },
+  {
+    "english": "BNP Paribas",
+    "korean": "BNP 파리바"
+  },
+  {
+    "english": "Boeing",
+    "korean": "보잉"
+  },
+  {
+    "english": "Bogotá",
+    "korean": "보고타"
+  },
+  {
+    "english": "BOJ",
+    "korean": "일본은행"
+  },
+  {
+    "english": "Bola Tinubu",
+    "korean": "볼라 티누부"
+  },
+  {
+    "english": "Booking Holdings",
+    "korean": "부킹 홀딩스"
+  },
+  {
+    "english": "BorgWarner",
+    "korean": "보그워너"
+  },
+  {
+    "english": "Bostic",
+    "korean": "보스틱"
+  },
+  {
+    "english": "Boston",
+    "korean": "보스턴"
+  },
+  {
+    "english": "Boston Scientific",
+    "korean": "보스턴 사이언티픽"
+  },
+  {
+    "english": "Bowman",
+    "korean": "보먼"
+  },
+  {
+    "english": "BP",
+    "korean": "BP"
+  },
+  {
+    "english": "Brad Garlinghouse",
+    "korean": "브래드 갈링하우스"
+  },
+  {
+    "english": "Brian Armstrong",
+    "korean": "브라이언 암스트롱"
+  },
+  {
+    "english": "Brian Chesky",
+    "korean": "브라이언 체스키"
+  },
+  {
+    "english": "Brian Kemp",
+    "korean": "브라이언 켐프"
+  },
+  {
+    "english": "Brian Moynihan",
+    "korean": "브라이언 모이니핸"
+  },
+  {
+    "english": "British American Tobacco",
+    "korean": "브리티시 아메리칸 토바코"
+  },
+  {
+    "english": "Broadcom",
+    "korean": "브로드컴"
+  },
+  {
+    "english": "Brooke Rollins",
+    "korean": "브룩 롤린스"
+  },
+  {
+    "english": "Brussels",
+    "korean": "브뤼셀"
+  },
+  {
+    "english": "Budapest",
+    "korean": "부다페스트"
+  },
+  {
+    "english": "Buenos Aires",
+    "korean": "부에노스아이레스"
+  },
+  {
+    "english": "Buffett",
+    "korean": "버핏"
+  },
+  {
+    "english": "Bullock",
+    "korean": "불록"
+  },
+  {
+    "english": "Busan",
+    "korean": "부산"
+  },
+  {
+    "english": "BYD",
+    "korean": "BYD"
+  },
+  {
+    "english": "ByteDance",
+    "korean": "바이트댄스"
+  },
+  {
+    "english": "Cadence Design Systems",
+    "korean": "케이던스 디자인 시스템즈"
+  },
+  {
+    "english": "Caesars Entertainment",
+    "korean": "시저스 엔터테인먼트"
+  },
+  {
+    "english": "Cairo",
+    "korean": "카이로"
+  },
+  {
+    "english": "Cameron Winklevoss",
+    "korean": "캐머런 윙클보스"
+  },
+  {
+    "english": "Canadian National Railway",
+    "korean": "캐나다 국영 철도"
+  },
+  {
+    "english": "Canadian Pacific Kansas City",
+    "korean": "캐나다 퍼시픽 캔자스 시티"
+  },
+  {
+    "english": "Canva",
+    "korean": "캔바"
+  },
+  {
+    "english": "Capital One",
+    "korean": "캐피탈 원"
+  },
+  {
+    "english": "Capitol Hill",
+    "korean": "캐피톨 힐"
+  },
+  {
+    "english": "Cardinal Health",
+    "korean": "카디널 헬스"
+  },
+  {
+    "english": "Carl Icahn",
+    "korean": "칼 아이칸"
+  },
+  {
+    "english": "Carlos Slim",
+    "korean": "카를로스 슬림"
+  },
+  {
+    "english": "Carnival Corporation",
+    "korean": "카니발 코퍼레이션"
+  },
+  {
+    "english": "Carrefour",
+    "korean": "까르푸"
+  },
+  {
+    "english": "Caterpillar",
+    "korean": "캐터필러"
+  },
+  {
+    "english": "Cathie Wood",
+    "korean": "캐시 우드"
+  },
+  {
+    "english": "CATL",
+    "korean": "CATL"
+  },
+  {
+    "english": "Cava",
+    "korean": "카바"
+  },
+  {
+    "english": "CBRE Group",
+    "korean": "CBRE 그룹"
+  },
+  {
+    "english": "Celltrion",
+    "korean": "셀트리온"
+  },
+  {
+    "english": "Cencora",
+    "korean": "센코라"
+  },
+  {
+    "english": "Centene",
+    "korean": "센틴"
+  },
+  {
+    "english": "Chainalysis",
+    "korean": "체이널리시스"
+  },
+  {
+    "english": "Chang-yong Rhee",
+    "korean": "이창용"
+  },
+  {
+    "english": "Changpeng Zhao",
+    "korean": "자오 창펑"
+  },
+  {
+    "english": "Charles Michel",
+    "korean": "샤를 미셸"
+  },
+  {
+    "english": "Charles River",
+    "korean": "찰스 리버"
+  },
+  {
+    "english": "Charles Schwab",
+    "korean": "찰스 슈왑"
+  },
+  {
+    "english": "Charlie Munger",
+    "korean": "찰리 멍거"
+  },
+  {
+    "english": "Check Point",
+    "korean": "체크포인트"
+  },
+  {
+    "english": "Chevron",
+    "korean": "쉐브론"
+  },
+  {
+    "english": "Chewy",
+    "korean": "츄이"
+  },
+  {
+    "english": "Chey Tae-won",
+    "korean": "최태원"
+  },
+  {
+    "english": "Chicago",
+    "korean": "시카고"
+  },
+  {
+    "english": "Chime",
+    "korean": "차임"
+  },
+  {
+    "english": "China Construction Bank",
+    "korean": "중국건설은행"
+  },
+  {
+    "english": "China Mobile",
+    "korean": "차이나 모바일"
+  },
+  {
+    "english": "Chipotle Mexican Grill",
+    "korean": "치폴레 멕시칸 그릴"
+  },
+  {
+    "english": "Cho Kuk",
+    "korean": "조국"
+  },
+  {
+    "english": "Choe Son Hui",
+    "korean": "최선희"
+  },
+  {
+    "english": "Choi Sang-mok",
+    "korean": "최상목"
+  },
+  {
+    "english": "Chris Wright",
+    "korean": "크리스 라이트"
+  },
+  {
+    "english": "Christian Lindner",
+    "korean": "크리스티안 린트너"
+  },
+  {
+    "english": "Christine Lagarde",
+    "korean": "크리스틴 라가르드"
+  },
+  {
+    "english": "Christopher Luxon",
+    "korean": "크리스토퍼 럭슨"
+  },
+  {
+    "english": "Christopher Waller",
+    "korean": "크리스토퍼 월러"
+  },
+  {
+    "english": "Chubb",
+    "korean": "처브"
+  },
+  {
+    "english": "Chuck Robbins",
+    "korean": "척 로빈스"
+  },
+  {
+    "english": "Chuck Schumer",
+    "korean": "척 슈머"
+  },
+  {
+    "english": "Chung Euisun",
+    "korean": "정의선"
+  },
+  {
+    "english": "Cigna",
+    "korean": "시그나"
+  },
+  {
+    "english": "Cintas",
+    "korean": "신타스"
+  },
+  {
+    "english": "Circle",
+    "korean": "서클"
+  },
+  {
+    "english": "Cirrus Logic",
+    "korean": "씨러스 로직"
+  },
+  {
+    "english": "Cisco Systems",
+    "korean": "시스코 시스템즈"
+  },
+  {
+    "english": "Citigroup",
+    "korean": "씨티그룹"
+  },
+  {
+    "english": "Claudia Sheinbaum",
+    "korean": "클라우디아 셰인바움"
+  },
+  {
+    "english": "Claudio Borio",
+    "korean": "클라우디오 보리오"
+  },
+  {
+    "english": "Clem Delangue",
+    "korean": "클레망 들랑그"
+  },
+  {
+    "english": "Cliff Asness",
+    "korean": "클리프 아스네스"
+  },
+  {
+    "english": "Cloudflare",
+    "korean": "클라우드플레어"
+  },
+  {
+    "english": "CME Group",
+    "korean": "CME 그룹"
+  },
+  {
+    "english": "Coca-Cola",
+    "korean": "코카콜라"
+  },
+  {
+    "english": "Coinbase",
+    "korean": "코인베이스"
+  },
+  {
+    "english": "Coles",
+    "korean": "콜스"
+  },
+  {
+    "english": "Colgate-Palmolive",
+    "korean": "콜게이트-팜올리브"
+  },
+  {
+    "english": "Colin Huang",
+    "korean": "콜린 황"
+  },
+  {
+    "english": "Comcast",
+    "korean": "컴캐스트"
+  },
+  {
+    "english": "Commonwealth Bank of Australia",
+    "korean": "호주 커먼웰스 은행"
+  },
+  {
+    "english": "Confluent",
+    "korean": "컨플루언트"
+  },
+  {
+    "english": "ConocoPhillips",
+    "korean": "코노코필립스"
+  },
+  {
+    "english": "ConsenSys",
+    "korean": "컨센시스"
+  },
+  {
+    "english": "Constellation Brands",
+    "korean": "컨스텔레이션 브랜드"
+  },
+  {
+    "english": "Constellation Energy",
+    "korean": "컨스텔레이션 에너지"
+  },
+  {
+    "english": "Contemporary Amperex Technology",
+    "korean": "CATL"
+  },
+  {
+    "english": "Cooper Companies",
+    "korean": "쿠퍼 컴퍼니즈"
+  },
+  {
+    "english": "Copenhagen",
+    "korean": "코펜하겐"
+  },
+  {
+    "english": "Corning",
+    "korean": "코닝"
+  },
+  {
+    "english": "Corsair",
+    "korean": "커세어"
+  },
+  {
+    "english": "Cory Booker",
+    "korean": "코리 부커"
+  },
+  {
+    "english": "CoStar Group",
+    "korean": "코스타 그룹"
+  },
+  {
+    "english": "Costco Wholesale",
+    "korean": "코스트코 홀세일"
+  },
+  {
+    "english": "Coupang",
+    "korean": "쿠팡"
+  },
+  {
+    "english": "CPI",
+    "korean": "CPI"
+  },
+  {
+    "english": "Credit Suisse",
+    "korean": "크레디트 스위스"
+  },
+  {
+    "english": "CRISPR Therapeutics",
+    "korean": "크리스퍼 테라퓨틱스"
+  },
+  {
+    "english": "Cristiano Amon",
+    "korean": "크리스티아노 아몬"
+  },
+  {
+    "english": "CrowdStrike",
+    "korean": "크라우드스트라이크"
+  },
+  {
+    "english": "Crown Castle",
+    "korean": "크라운 캐슬"
+  },
+  {
+    "english": "Cruise",
+    "korean": "크루즈"
+  },
+  {
+    "english": "CSL",
+    "korean": "CSL"
+  },
+  {
+    "english": "CSX",
+    "korean": "CSX"
+  },
+  {
+    "english": "Cummins",
+    "korean": "커민스"
+  },
+  {
+    "english": "CureVac",
+    "korean": "큐어백"
+  },
+  {
+    "english": "CVS Health",
+    "korean": "CVS 헬스"
+  },
+  {
+    "english": "Cyril Ramaphosa",
+    "korean": "시릴 라마포사"
+  },
+  {
+    "english": "Daikin Industries",
+    "korean": "다이킨 공업"
+  },
+  {
+    "english": "Dalia Grybauskaitė",
+    "korean": "달리아 그리바우스카이테"
+  },
+  {
+    "english": "Dalio",
+    "korean": "달리오"
+  },
+  {
+    "english": "Dallas",
+    "korean": "댈러스"
+  },
+  {
+    "english": "Daly",
+    "korean": "데일리"
+  },
+  {
+    "english": "Dan Loeb",
+    "korean": "댄 로브"
+  },
+  {
+    "english": "Danaher",
+    "korean": "다나허"
+  },
+  {
+    "english": "Daniel Ek",
+    "korean": "다니엘 에크"
+  },
+  {
+    "english": "Daniel Noboa",
+    "korean": "다니엘 노보아"
+  },
+  {
+    "english": "Danielle Smith",
+    "korean": "다니엘 스미스"
+  },
+  {
+    "english": "Darden Restaurants",
+    "korean": "다든 레스토랑"
+  },
+  {
+    "english": "Dario Amodei",
+    "korean": "다리오 아모데이"
+  },
+  {
+    "english": "Datadog",
+    "korean": "데이터독"
+  },
+  {
+    "english": "David Cameron",
+    "korean": "데이비드 캐머런"
+  },
+  {
+    "english": "David Einhorn",
+    "korean": "데이비드 아인혼"
+  },
+  {
+    "english": "David Solomon",
+    "korean": "데이비드 솔로몬"
+  },
+  {
+    "english": "David Tepper",
+    "korean": "데이비드 테퍼"
+  },
+  {
+    "english": "Davos",
+    "korean": "다보스"
+  },
+  {
+    "english": "DeepSeek",
+    "korean": "딥시크"
+  },
+  {
+    "english": "Deere & Company",
+    "korean": "디어 앤 컴퍼니"
+  },
+  {
+    "english": "Dell Technologies",
+    "korean": "델 테크놀로지스"
+  },
+  {
+    "english": "Delta Air Lines",
+    "korean": "델타 항공"
+  },
+  {
+    "english": "Demis Hassabis",
+    "korean": "데미스 허사비스"
+  },
+  {
+    "english": "Dentsply Sirona",
+    "korean": "덴츠플라이 시로나"
+  },
+  {
+    "english": "Denver",
+    "korean": "덴버"
+  },
+  {
+    "english": "Detroit",
+    "korean": "디트로이트"
+  },
+  {
+    "english": "Deutsche Bank",
+    "korean": "도이치뱅크"
+  },
+  {
+    "english": "Deutsche Telekom",
+    "korean": "도이치 텔레콤"
+  },
+  {
+    "english": "Dexcom",
+    "korean": "덱스콤"
+  },
+  {
+    "english": "Diageo",
+    "korean": "디아지오"
+  },
+  {
+    "english": "Dick Durbin",
+    "korean": "딕 더빈"
+  },
+  {
+    "english": "Dieter Schwarz",
+    "korean": "디터 슈바르츠"
+  },
+  {
+    "english": "Digital Realty",
+    "korean": "디지털 리얼티"
+  },
+  {
+    "english": "Dimon",
+    "korean": "다이먼"
+  },
+  {
+    "english": "Dina Boluarte",
+    "korean": "디나 볼루아르테"
+  },
+  {
+    "english": "Ding Xuexiang",
+    "korean": "딩쉐샹"
+  },
+  {
+    "english": "Discover Financial",
+    "korean": "디스커버 파이낸셜"
+  },
+  {
+    "english": "Disney",
+    "korean": "디즈니"
+  },
+  {
+    "english": "Dmytro Kuleba",
+    "korean": "드미트로 쿨레바"
+  },
+  {
+    "english": "DocuSign",
+    "korean": "도큐사인"
+  },
+  {
+    "english": "Doha",
+    "korean": "도하"
+  },
+  {
+    "english": "Dollar General",
+    "korean": "달러 제너럴"
+  },
+  {
+    "english": "Dollar Tree",
+    "korean": "달러 트리"
+  },
+  {
+    "english": "Dominion Energy",
+    "korean": "도미니언 에너지"
+  },
+  {
+    "english": "Domino's Pizza",
+    "korean": "도미노피자"
+  },
+  {
+    "english": "Donald Trump",
+    "korean": "도널드 트럼프"
+  },
+  {
+    "english": "Donald Tusk",
+    "korean": "도날트 투스크"
+  },
+  {
+    "english": "Doosan Enerbility",
+    "korean": "두산에너빌리티"
+  },
+  {
+    "english": "Doug Burgum",
+    "korean": "더그 버검"
+  },
+  {
+    "english": "Doug Collins",
+    "korean": "더그 콜린스"
+  },
+  {
+    "english": "Doximity",
+    "korean": "독시미티"
+  },
+  {
+    "english": "Druckenmiller",
+    "korean": "드러켄밀러"
+  },
+  {
+    "english": "Dubai",
+    "korean": "두바이"
+  },
+  {
+    "english": "Duke Energy",
+    "korean": "듀크 에너지"
+  },
+  {
+    "english": "Dunamu",
+    "korean": "두나무"
+  },
+  {
+    "english": "DuPont",
+    "korean": "듀폰"
+  },
+  {
+    "english": "E-Trade",
+    "korean": "이트레이드"
+  },
+  {
+    "english": "Eaton",
+    "korean": "이튼"
+  },
+  {
+    "english": "eBay",
+    "korean": "이베이"
+  },
+  {
+    "english": "Ebrahim Raisi",
+    "korean": "에브라힘 라이시"
+  },
+  {
+    "english": "ECB",
+    "korean": "ECB"
+  },
+  {
+    "english": "Ecolab",
+    "korean": "이콜랩"
+  },
+  {
+    "english": "Editas Medicine",
+    "korean": "에디타스 메디슨"
+  },
+  {
+    "english": "Edwards Lifesciences",
+    "korean": "에드워즈 라이프사이언스"
+  },
+  {
+    "english": "Egils Levits",
+    "korean": "에길스 레비츠"
+  },
+  {
+    "english": "EIA",
+    "korean": "EIA"
+  },
+  {
+    "english": "El-Erian",
+    "korean": "엘에리언"
+  },
+  {
+    "english": "Elastic",
+    "korean": "엘라스틱"
+  },
+  {
+    "english": "Elevance Health",
+    "korean": "엘레반스 헬스"
+  },
+  {
+    "english": "Eli Lilly",
+    "korean": "일라이 릴리"
+  },
+  {
+    "english": "Elise Stefanik",
+    "korean": "엘리스 스테파닉"
+  },
+  {
+    "english": "Elissa Slotkin",
+    "korean": "엘리사 슬롯킨"
+  },
+  {
+    "english": "Elizabeth Warren",
+    "korean": "엘리자베스 워런"
+  },
+  {
+    "english": "Elon",
+    "korean": "일론"
+  },
+  {
+    "english": "Elon Musk",
+    "korean": "일론 머스크"
+  },
+  {
+    "english": "Emad Mostaque",
+    "korean": "에마드 모스타크"
+  },
+  {
+    "english": "Emerson Electric",
+    "korean": "에머슨 일렉트릭"
+  },
+  {
+    "english": "Emmanuel",
+    "korean": "에마뉘엘"
+  },
+  {
+    "english": "Emmanuel Macron",
+    "korean": "에마뉘엘 마크롱"
+  },
+  {
+    "english": "Enbridge",
+    "korean": "엔브리지"
+  },
+  {
+    "english": "Epic Games",
+    "korean": "에픽게임즈"
+  },
+  {
+    "english": "Equinix",
+    "korean": "에퀴닉스"
+  },
+  {
+    "english": "Erdogan",
+    "korean": "에르도안"
+  },
+  {
+    "english": "Erdoğan",
+    "korean": "에르도안"
+  },
+  {
+    "english": "Eric Schmidt",
+    "korean": "에릭 슈미트"
+  },
+  {
+    "english": "Eric Yuan",
+    "korean": "에릭 위안"
+  },
+  {
+    "english": "EssilorLuxottica",
+    "korean": "에실로룩소티카"
+  },
+  {
+    "english": "Estée Lauder",
+    "korean": "에스티 로더"
+  },
+  {
+    "english": "Etsy",
+    "korean": "엣시"
+  },
+  {
+    "english": "Evan Spiegel",
+    "korean": "에반 스피겔"
+  },
+  {
+    "english": "Exact Sciences",
+    "korean": "이그잭트 사이언스"
+  },
+  {
+    "english": "Exelon",
+    "korean": "엑셀론"
+  },
+  {
+    "english": "Exxon Mobil",
+    "korean": "엑손모빌"
+  },
+  {
+    "english": "ExxonMobil",
+    "korean": "엑슨모빌"
+  },
+  {
+    "english": "Fast Retailing",
+    "korean": "패스트 리테일링"
+  },
+  {
+    "english": "Fatih Birol",
+    "korean": "파티흐 비롤"
+  },
+  {
+    "english": "FedEx",
+    "korean": "페덱스"
+  },
+  {
+    "english": "Fei-Fei Li",
+    "korean": "페이페이 리"
+  },
+  {
+    "english": "Ferdinand Marcos Jr.",
+    "korean": "페르디난드 마르코스 주니어"
+  },
+  {
+    "english": "Ferrari",
+    "korean": "페라리"
+  },
+  {
+    "english": "Fidelity Investments",
+    "korean": "피델리티 인베스트먼트"
+  },
+  {
+    "english": "Fidelity National Information Services",
+    "korean": "피델리티 내셔널 인포메이션 서비스"
+  },
+  {
+    "english": "Figma",
+    "korean": "피그마"
+  },
+  {
+    "english": "Fink",
+    "korean": "핑크"
+  },
+  {
+    "english": "FireEye",
+    "korean": "파이어아이"
+  },
+  {
+    "english": "Fiserv",
+    "korean": "파이서브"
+  },
+  {
+    "english": "Fisker",
+    "korean": "피스커"
+  },
+  {
+    "english": "FOMC",
+    "korean": "FOMC"
+  },
+  {
+    "english": "Ford Motor",
+    "korean": "포드 모터"
+  },
+  {
+    "english": "Fortinet",
+    "korean": "포티넷"
+  },
+  {
+    "english": "Fortive",
+    "korean": "포티브"
+  },
+  {
+    "english": "Foxconn",
+    "korean": "폭스콘"
+  },
+  {
+    "english": "François-Henri Pinault",
+    "korean": "프랑수아 앙리 피노"
+  },
+  {
+    "english": "Françoise Bettencourt Meyers",
+    "korean": "프랑수아즈 베탕쿠르 메이예르"
+  },
+  {
+    "english": "Frankfurt",
+    "korean": "프랑크푸르트"
+  },
+  {
+    "english": "Franklin Templeton",
+    "korean": "프랭클린 템플턴"
+  },
+  {
+    "english": "Freeport-McMoRan",
+    "korean": "프리포트 맥모란"
+  },
+  {
+    "english": "Friedrich Merz",
+    "korean": "프리드리히 메르츠"
+  },
+  {
+    "english": "Fumio Kishida",
+    "korean": "기시다 후미오"
+  },
+  {
+    "english": "Gabriel Boric",
+    "korean": "가브리엘 보리치"
+  },
+  {
+    "english": "Garmin",
+    "korean": "가민"
+  },
+  {
+    "english": "Gary Peters",
+    "korean": "게리 피터스"
+  },
+  {
+    "english": "Gautam Adani",
+    "korean": "가우탐 아다니"
+  },
+  {
+    "english": "Gavin Newsom",
+    "korean": "개빈 뉴섬"
+  },
+  {
+    "english": "GE Aerospace",
+    "korean": "GE 에어로스페이스"
+  },
+  {
+    "english": "Gemini",
+    "korean": "제미니"
+  },
+  {
+    "english": "Gen Nakatani",
+    "korean": "나카타니 겐"
+  },
+  {
+    "english": "General Dynamics",
+    "korean": "제너럴 다이내믹스"
+  },
+  {
+    "english": "General Electric",
+    "korean": "제너럴 일렉트릭"
+  },
+  {
+    "english": "General Mills",
+    "korean": "제너럴 밀스"
+  },
+  {
+    "english": "General Motors",
+    "korean": "제너럴 모터스"
+  },
+  {
+    "english": "Geneva",
+    "korean": "제네바"
+  },
+  {
+    "english": "George Kurian",
+    "korean": "조지 쿠리안"
+  },
+  {
+    "english": "George Roberts",
+    "korean": "조지 로버츠"
+  },
+  {
+    "english": "George Soros",
+    "korean": "조지 소로스"
+  },
+  {
+    "english": "Gilead Sciences",
+    "korean": "길리어드 사이언스"
+  },
+  {
+    "english": "Gina Raimondo",
+    "korean": "지나 레이몬도"
+  },
+  {
+    "english": "Giorgia",
+    "korean": "조르자"
+  },
+  {
+    "english": "Giorgia Meloni",
+    "korean": "조르자 멜로니"
+  },
+  {
+    "english": "Giovanni Ferrero",
+    "korean": "지오반니 페레로"
+  },
+  {
+    "english": "Gitanas Nausėda",
+    "korean": "기타나스 나우세다"
+  },
+  {
+    "english": "GitLab",
+    "korean": "깃랩"
+  },
+  {
+    "english": "Glencore",
+    "korean": "글렌코어"
+  },
+  {
+    "english": "Glenn Youngkin",
+    "korean": "글렌 영킨"
+  },
+  {
+    "english": "GlobalFoundries",
+    "korean": "글로벌파운드리스"
+  },
+  {
+    "english": "Goldman Sachs",
+    "korean": "골드만삭스"
+  },
+  {
+    "english": "GoodRx",
+    "korean": "굿알엑스"
+  },
+  {
+    "english": "Google",
+    "korean": "구글"
+  },
+  {
+    "english": "Goolsbee",
+    "korean": "굴즈비"
+  },
+  {
+    "english": "Greg Abbott",
+    "korean": "그렉 애벗"
+  },
+  {
+    "english": "Greg Brockman",
+    "korean": "그렉 브록만"
+  },
+  {
+    "english": "Gretchen Whitmer",
+    "korean": "그레첸 휘트머"
+  },
+  {
+    "english": "Griffin",
+    "korean": "그리핀"
+  },
+  {
+    "english": "GSK",
+    "korean": "GSK"
+  },
+  {
+    "english": "Guangzhou",
+    "korean": "광저우"
+  },
+  {
+    "english": "Guardant Health",
+    "korean": "가던트 헬스"
+  },
+  {
+    "english": "Gundlach",
+    "korean": "건들락"
+  },
+  {
+    "english": "Gustavo Petro",
+    "korean": "구스타보 페트로"
+  },
+  {
+    "english": "H&M",
+    "korean": "H&M"
+  },
+  {
+    "english": "H&R Block",
+    "korean": "H&R 블록"
+  },
+  {
+    "english": "Hagiuda",
+    "korean": "하기우다"
+  },
+  {
+    "english": "Hakeem Jeffries",
+    "korean": "하킴 제프리스"
+  },
+  {
+    "english": "Hamdok Abdalla",
+    "korean": "함독 압달라"
+  },
+  {
+    "english": "Hammack",
+    "korean": "해맥"
+  },
+  {
+    "english": "Han Dong-hoon",
+    "korean": "한동훈"
+  },
+  {
+    "english": "Han Duck-soo",
+    "korean": "한덕수"
+  },
+  {
+    "english": "Hanoi",
+    "korean": "하노이"
+  },
+  {
+    "english": "Harker",
+    "korean": "하커"
+  },
+  {
+    "english": "Harris",
+    "korean": "해리스"
+  },
+  {
+    "english": "Harrison Chase",
+    "korean": "해리슨 체이스"
+  },
+  {
+    "english": "Haruhiko Kuroda",
+    "korean": "구로다 하루히코"
+  },
+  {
+    "english": "HashiCorp",
+    "korean": "하시코프"
+  },
+  {
+    "english": "Hassett",
+    "korean": "해셋"
+  },
+  {
+    "english": "Hayashi",
+    "korean": "하야시"
+  },
+  {
+    "english": "HCA Healthcare",
+    "korean": "HCA 헬스케어"
+  },
+  {
+    "english": "HD Hyundai",
+    "korean": "HD현대"
+  },
+  {
+    "english": "HDFC Bank",
+    "korean": "HDFC 은행"
+  },
+  {
+    "english": "He Lifeng",
+    "korean": "허리펑"
+  },
+  {
+    "english": "He Xiaopeng",
+    "korean": "허샤오펑"
+  },
+  {
+    "english": "Helsinki",
+    "korean": "헬싱키"
+  },
+  {
+    "english": "Henry Kravis",
+    "korean": "헨리 크래비스"
+  },
+  {
+    "english": "Hermès",
+    "korean": "에르메스"
+  },
+  {
+    "english": "Hershey",
+    "korean": "허쉬"
+  },
+  {
+    "english": "Hewlett Packard Enterprise",
+    "korean": "휴렛 팩커드 엔터프라이즈"
+  },
+  {
+    "english": "Hillary Clinton",
+    "korean": "힐러리 클린턴"
+  },
+  {
+    "english": "Hilton Worldwide",
+    "korean": "힐튼 월드와이드"
+  },
+  {
+    "english": "Hims & Hers",
+    "korean": "힘스 앤 허스"
+  },
+  {
+    "english": "Hitachi",
+    "korean": "히타치"
+  },
+  {
+    "english": "Ho Chi Minh City",
+    "korean": "호치민시"
+  },
+  {
+    "english": "Hock Tan",
+    "korean": "혹 탄"
+  },
+  {
+    "english": "Hologic",
+    "korean": "홀로직"
+  },
+  {
+    "english": "Home Depot",
+    "korean": "홈 디포"
+  },
+  {
+    "english": "Honda Motor",
+    "korean": "혼다"
+  },
+  {
+    "english": "Honeywell",
+    "korean": "하니웰"
+  },
+  {
+    "english": "Hong Kong",
+    "korean": "홍콩"
+  },
+  {
+    "english": "Houston",
+    "korean": "휴스턴"
+  },
+  {
+    "english": "Howard Lutnick",
+    "korean": "하워드 루트닉"
+  },
+  {
+    "english": "Howard Marks",
+    "korean": "하워드 막스"
+  },
+  {
+    "english": "HP Inc.",
+    "korean": "HP"
+  },
+  {
+    "english": "HSBC",
+    "korean": "HSBC"
+  },
+  {
+    "english": "Hu Jintao",
+    "korean": "후진타오"
+  },
+  {
+    "english": "Huawei",
+    "korean": "화웨이"
+  },
+  {
+    "english": "Humana",
+    "korean": "휴머나"
+  },
+  {
+    "english": "Hun Manet",
+    "korean": "훈 마넷"
+  },
+  {
+    "english": "Huw Pill",
+    "korean": "휴 필"
+  },
+  {
+    "english": "HYBE",
+    "korean": "하이브"
+  },
+  {
+    "english": "Hyundai Motor",
+    "korean": "현대자동차"
+  },
+  {
+    "english": "Hyundai Rotem",
+    "korean": "현대로템"
+  },
+  {
+    "english": "IAEA",
+    "korean": "IAEA"
+  },
+  {
+    "english": "IBM",
+    "korean": "IBM"
+  },
+  {
+    "english": "Icahn",
+    "korean": "아이칸"
+  },
+  {
+    "english": "Ichiro Matsui",
+    "korean": "마쓰이 이치로"
+  },
+  {
+    "english": "ICICI Bank",
+    "korean": "ICICI 은행"
+  },
+  {
+    "english": "IDEXX Laboratories",
+    "korean": "IDEXX 래버러토리스"
+  },
+  {
+    "english": "IEA",
+    "korean": "IEA"
+  },
+  {
+    "english": "IKEA",
+    "korean": "이케아"
+  },
+  {
+    "english": "Ilhan Omar",
+    "korean": "일한 오마르"
+  },
+  {
+    "english": "Illinois Tool Works",
+    "korean": "일리노이 툴 웍스"
+  },
+  {
+    "english": "Illumina",
+    "korean": "일루미나"
+  },
+  {
+    "english": "Ilya",
+    "korean": "일리야"
+  },
+  {
+    "english": "Ilya Sutskever",
+    "korean": "일리야 수츠케버"
+  },
+  {
+    "english": "IMF",
+    "korean": "IMF"
+  },
+  {
+    "english": "Inditex",
+    "korean": "인디텍스"
+  },
+  {
+    "english": "Industrial and Commercial Bank of China",
+    "korean": "중국공상은행"
+  },
+  {
+    "english": "Infineon Technologies",
+    "korean": "인피니언 테크놀로지스"
+  },
+  {
+    "english": "Infosys",
+    "korean": "인포시스"
+  },
+  {
+    "english": "Intel",
+    "korean": "인텔"
+  },
+  {
+    "english": "Intellia Therapeutics",
+    "korean": "인텔리아 테라퓨틱스"
+  },
+  {
+    "english": "Interactive Brokers",
+    "korean": "인터랙티브 브로커스"
+  },
+  {
+    "english": "Intercontinental Exchange",
+    "korean": "인터컨티넨탈 익스체인지"
+  },
+  {
+    "english": "Intuit",
+    "korean": "인튜이트"
+  },
+  {
+    "english": "Intuitive Surgical",
+    "korean": "인튜이티브 서지컬"
+  },
+  {
+    "english": "Invesco",
+    "korean": "인베스코"
+  },
+  {
+    "english": "Invitae",
+    "korean": "인비테"
+  },
+  {
+    "english": "Ionis Pharmaceuticals",
+    "korean": "아이오니스 파마슈티컬스"
+  },
+  {
+    "english": "IQVIA",
+    "korean": "IQVIA"
+  },
+  {
+    "english": "Isaac Herzog",
+    "korean": "이삭 헤르조그"
+  },
+  {
+    "english": "Isabel Schnabel",
+    "korean": "이사벨 슈나벨"
+  },
+  {
+    "english": "Ishiba",
+    "korean": "이시바"
+  },
+  {
+    "english": "ISM",
+    "korean": "ISM"
+  },
+  {
+    "english": "Istanbul",
+    "korean": "이스탄불"
+  },
+  {
+    "english": "Itsunori Onodera",
+    "korean": "오노데라 이쓰노리"
+  },
+  {
+    "english": "Iwaya",
+    "korean": "이와야"
+  },
+  {
+    "english": "J.D. Vance",
+    "korean": "J.D. 밴스"
+  },
+  {
+    "english": "Jack Dorsey",
+    "korean": "잭 도시"
+  },
+  {
+    "english": "Jack Ma",
+    "korean": "마윈"
+  },
+  {
+    "english": "Jacqueline Mars",
+    "korean": "재클린 마스"
+  },
+  {
+    "english": "Jakarta",
+    "korean": "자카르타"
+  },
+  {
+    "english": "Jake Sullivan",
+    "korean": "제이크 설리번"
+  },
+  {
+    "english": "Jamie Dimon",
+    "korean": "제이미 다이먼"
+  },
+  {
+    "english": "Jamieson Greer",
+    "korean": "제이미슨 그리어"
+  },
+  {
+    "english": "Jane Fraser",
+    "korean": "제인 프레이저"
+  },
+  {
+    "english": "Janet Yellen",
+    "korean": "재닛 옐런"
+  },
+  {
+    "english": "Javier Milei",
+    "korean": "하비에르 밀레이"
+  },
+  {
+    "english": "Jay Y. Lee",
+    "korean": "이재용"
+  },
+  {
+    "english": "JB Pritzker",
+    "korean": "JB 프리츠커"
+  },
+  {
+    "english": "JD Vance",
+    "korean": "JD 밴스"
+  },
+  {
+    "english": "JD.com",
+    "korean": "JD.com"
+  },
+  {
+    "english": "Jeanne Shaheen",
+    "korean": "진 샤힌"
+  },
+  {
+    "english": "Jeff Bezos",
+    "korean": "제프 베이조스"
+  },
+  {
+    "english": "Jeff Schmid",
+    "korean": "제프 슈미드"
+  },
+  {
+    "english": "Jefferson",
+    "korean": "제퍼슨"
+  },
+  {
+    "english": "Jeffrey Gundlach",
+    "korean": "제프리 건들락"
+  },
+  {
+    "english": "Jens Stoltenberg",
+    "korean": "옌스 스톨텐베르그"
+  },
+  {
+    "english": "Jensen",
+    "korean": "젠슨"
+  },
+  {
+    "english": "Jensen Huang",
+    "korean": "젠슨 황"
+  },
+  {
+    "english": "Jerome Powell",
+    "korean": "제롬 파월"
+  },
+  {
+    "english": "Jerusalem",
+    "korean": "예루살렘"
+  },
+  {
+    "english": "Jessica Livingston",
+    "korean": "제시카 리빙스턴"
+  },
+  {
+    "english": "Jim Chanos",
+    "korean": "짐 차노스"
+  },
+  {
+    "english": "Jim Farley",
+    "korean": "짐 팔리"
+  },
+  {
+    "english": "Jim Jordan",
+    "korean": "짐 조던"
+  },
+  {
+    "english": "Jim Simons",
+    "korean": "짐 사이먼스"
+  },
+  {
+    "english": "Jim Walton",
+    "korean": "짐 월튼"
+  },
+  {
+    "english": "Jinping",
+    "korean": "진핑"
+  },
+  {
+    "english": "Joachim Nagel",
+    "korean": "요아힘 나겔"
+  },
+  {
+    "english": "Joby Aviation",
+    "korean": "조비 에비에이션"
+  },
+  {
+    "english": "Joe Biden",
+    "korean": "조 바이든"
+  },
+  {
+    "english": "Johannesburg",
+    "korean": "요하네스버그"
+  },
+  {
+    "english": "John Bogle",
+    "korean": "존 보글"
+  },
+  {
+    "english": "John Bolton",
+    "korean": "존 볼턴"
+  },
+  {
+    "english": "John Cornyn",
+    "korean": "존 코닌"
+  },
+  {
+    "english": "John Fetterman",
+    "korean": "존 페터먼"
+  },
+  {
+    "english": "John Mars",
+    "korean": "존 마스"
+  },
+  {
+    "english": "John Ratcliffe",
+    "korean": "존 래트클리프"
+  },
+  {
+    "english": "John Thune",
+    "korean": "존 툰"
+  },
+  {
+    "english": "John Williams",
+    "korean": "존 윌리엄스"
+  },
+  {
+    "english": "Johnson & Johnson",
+    "korean": "존슨앤드존슨"
+  },
+  {
+    "english": "JOLTS",
+    "korean": "JOLTS"
+  },
+  {
+    "english": "Jon Husted",
+    "korean": "존 허스티드"
+  },
+  {
+    "english": "Jon Ossoff",
+    "korean": "존 오소프"
+  },
+  {
+    "english": "Jonas Gahr Støre",
+    "korean": "요나스 가르 스퇴레"
+  },
+  {
+    "english": "Joni Ernst",
+    "korean": "조니 언스트"
+  },
+  {
+    "english": "Jony",
+    "korean": "조니"
+  },
+  {
+    "english": "Jony Ive",
+    "korean": "조니 아이브"
+  },
+  {
+    "english": "Jordan Bardella",
+    "korean": "조르당 바르델라"
+  },
+  {
+    "english": "Josh Hawley",
+    "korean": "조시 홀리"
+  },
+  {
+    "english": "Josh Shapiro",
+    "korean": "조시 샤피로"
+  },
+  {
+    "english": "JPMorgan Chase",
+    "korean": "JP모건 체이스"
+  },
+  {
+    "english": "Julius Baer",
+    "korean": "율리우스 베어"
+  },
+  {
+    "english": "Justin Trudeau",
+    "korean": "쥐스탱 트뤼도"
+  },
+  {
+    "english": "JYP Entertainment",
+    "korean": "JYP엔터테인먼트"
+  },
+  {
+    "english": "Kaja Kallas",
+    "korean": "카야 칼라스"
+  },
+  {
+    "english": "Kakao",
+    "korean": "카카오"
+  },
+  {
+    "english": "KakaoBank",
+    "korean": "카카오뱅크"
+  },
+  {
+    "english": "Kamala",
+    "korean": "카멀라"
+  },
+  {
+    "english": "Kamala Harris",
+    "korean": "카멀라 해리스"
+  },
+  {
+    "english": "Karoline Leavitt",
+    "korean": "캐롤라인 레빗"
+  },
+  {
+    "english": "Kash Patel",
+    "korean": "캐시 파텔"
+  },
+  {
+    "english": "Kashkari",
+    "korean": "캐시카리"
+  },
+  {
+    "english": "Kassim Majaliwa",
+    "korean": "카심 마잘리와"
+  },
+  {
+    "english": "Katherine Clark",
+    "korean": "캐서린 클라크"
+  },
+  {
+    "english": "Kathy Hochul",
+    "korean": "캐시 호컬"
+  },
+  {
+    "english": "Katsunobu Kato",
+    "korean": "가토 가쓰노부"
+  },
+  {
+    "english": "Kazuo Ueda",
+    "korean": "우에다 가즈오"
+  },
+  {
+    "english": "KB Financial Group",
+    "korean": "KB금융그룹"
+  },
+  {
+    "english": "Keir",
+    "korean": "키어"
+  },
+  {
+    "english": "Keir Starmer",
+    "korean": "키어 스타머"
+  },
+  {
+    "english": "Ken Griffin",
+    "korean": "켄 그리핀"
+  },
+  {
+    "english": "Keurig Dr Pepper",
+    "korean": "큐리그 닥터 페퍼"
+  },
+  {
+    "english": "Kevin Hassett",
+    "korean": "케빈 해셋"
+  },
+  {
+    "english": "Kevin McCarthy",
+    "korean": "케빈 매카시"
+  },
+  {
+    "english": "Kevin Scott",
+    "korean": "케빈 스콧"
+  },
+  {
+    "english": "Keysight Technologies",
+    "korean": "키사이트 테크놀로지스"
+  },
+  {
+    "english": "Kia",
+    "korean": "기아"
+  },
+  {
+    "english": "Kim Jong-un",
+    "korean": "김정은"
+  },
+  {
+    "english": "Kim Reynolds",
+    "korean": "킴 레이놀즈"
+  },
+  {
+    "english": "Kim Yo Jong",
+    "korean": "김여정"
+  },
+  {
+    "english": "Kim Yo-jong",
+    "korean": "김여정"
+  },
+  {
+    "english": "Kimberly-Clark",
+    "korean": "킴벌리-클라크"
+  },
+  {
+    "english": "Kishida",
+    "korean": "기시다"
+  },
+  {
+    "english": "KKR",
+    "korean": "KKR"
+  },
+  {
+    "english": "KKR & Co.",
+    "korean": "KKR"
+  },
+  {
+    "english": "KLA Corporation",
+    "korean": "KLA"
+  },
+  {
+    "english": "Klarna",
+    "korean": "클라르나"
+  },
+  {
+    "english": "Koichi Hagiuda",
+    "korean": "하기우다 코이치"
+  },
+  {
+    "english": "Kono",
+    "korean": "고노"
+  },
+  {
+    "english": "Kono Taro",
+    "korean": "고노 타로"
+  },
+  {
+    "english": "Koo Kwang-mo",
+    "korean": "구광모"
+  },
+  {
+    "english": "Korea Aerospace Industries",
+    "korean": "한국항공우주산업"
+  },
+  {
+    "english": "Kraft Heinz",
+    "korean": "크래프트 하인즈"
+  },
+  {
+    "english": "Krafton",
+    "korean": "크래프톤"
+  },
+  {
+    "english": "Kraken",
+    "korean": "크라켄"
+  },
+  {
+    "english": "Kristalina Georgieva",
+    "korean": "크리스탈리나 게오르기에바"
+  },
+  {
+    "english": "Kristi Noem",
+    "korean": "크리스티 놈"
+  },
+  {
+    "english": "Kroger",
+    "korean": "크로거"
+  },
+  {
+    "english": "KT Corporation",
+    "korean": "KT"
+  },
+  {
+    "english": "Kuala Lumpur",
+    "korean": "쿠알라룸푸르"
+  },
+  {
+    "english": "Kugler",
+    "korean": "쿠글러"
+  },
+  {
+    "english": "Kuroda",
+    "korean": "구로다"
+  },
+  {
+    "english": "Kuroda Haruhiko",
+    "korean": "구로다 하루히코"
+  },
+  {
+    "english": "Kweichow Moutai",
+    "korean": "귀주모태주"
+  },
+  {
+    "english": "Kyiv",
+    "korean": "키이우"
+  },
+  {
+    "english": "Kyle Bass",
+    "korean": "카일 배스"
+  },
+  {
+    "english": "L'Oréal",
+    "korean": "로레알"
+  },
+  {
+    "english": "Lagarde",
+    "korean": "라가르드"
+  },
+  {
+    "english": "Lagos",
+    "korean": "라고스"
+  },
+  {
+    "english": "Lam Research",
+    "korean": "램 리서치"
+  },
+  {
+    "english": "Larry Ellison",
+    "korean": "래리 엘리슨"
+  },
+  {
+    "english": "Larry Fink",
+    "korean": "래리 핑크"
+  },
+  {
+    "english": "Larry Kudlow",
+    "korean": "래리 커들로"
+  },
+  {
+    "english": "Larry Page",
+    "korean": "래리 페이지"
+  },
+  {
+    "english": "Las Vegas",
+    "korean": "라스베이거스"
+  },
+  {
+    "english": "Las Vegas Sands",
+    "korean": "라스베이거스 샌즈"
+  },
+  {
+    "english": "Lattice Semiconductor",
+    "korean": "래티스 반도체"
+  },
+  {
+    "english": "Lauren Boebert",
+    "korean": "로렌 보버트"
+  },
+  {
+    "english": "Lawrence Wong",
+    "korean": "로렌스 웡"
+  },
+  {
+    "english": "Lear",
+    "korean": "리어"
+  },
+  {
+    "english": "Leavitt",
+    "korean": "레빗"
+  },
+  {
+    "english": "Ledger",
+    "korean": "렛저"
+  },
+  {
+    "english": "Lee Jae-myung",
+    "korean": "이재명"
+  },
+  {
+    "english": "Lee Jun-seok",
+    "korean": "이준석"
+  },
+  {
+    "english": "Lee Nak-yon",
+    "korean": "이낙연"
+  },
+  {
+    "english": "Lee Soo-man",
+    "korean": "이수만"
+  },
+  {
+    "english": "Lee Zeldin",
+    "korean": "리 젤딘"
+  },
+  {
+    "english": "Lei Jun",
+    "korean": "레이쥔"
+  },
+  {
+    "english": "LendingClub",
+    "korean": "렌딩클럽"
+  },
+  {
+    "english": "Leon Black",
+    "korean": "레온 블랙"
+  },
+  {
+    "english": "LG Electronics",
+    "korean": "LG전자"
+  },
+  {
+    "english": "LG Energy Solution",
+    "korean": "LG에너지솔루션"
+  },
+  {
+    "english": "Li Auto",
+    "korean": "리오토"
+  },
+  {
+    "english": "Li Qiang",
+    "korean": "리창"
+  },
+  {
+    "english": "Li Xiang",
+    "korean": "리샹"
+  },
+  {
+    "english": "Lidl",
+    "korean": "리들"
+  },
+  {
+    "english": "Life Insurance Corp of India",
+    "korean": "인도생명보험공사"
+  },
+  {
+    "english": "Lilium",
+    "korean": "릴리움"
+  },
+  {
+    "english": "Lima",
+    "korean": "리마"
+  },
+  {
+    "english": "Linda McMahon",
+    "korean": "린다 맥마흔"
+  },
+  {
+    "english": "Linde",
+    "korean": "린데"
+  },
+  {
+    "english": "Lindsey Graham",
+    "korean": "린지 그레이엄"
+  },
+  {
+    "english": "Lisa Cook",
+    "korean": "리사 쿡"
+  },
+  {
+    "english": "Lisa Murkowski",
+    "korean": "리사 머카우스키"
+  },
+  {
+    "english": "Lisa Su",
+    "korean": "리사 수"
+  },
+  {
+    "english": "Lisbon",
+    "korean": "리스본"
+  },
+  {
+    "english": "Lloyd Austin",
+    "korean": "로이드 오스틴"
+  },
+  {
+    "english": "Lloyds Banking Group",
+    "korean": "로이드 뱅킹 그룹"
+  },
+  {
+    "english": "Lockheed Martin",
+    "korean": "록히드 마틴"
+  },
+  {
+    "english": "Logan",
+    "korean": "로건"
+  },
+  {
+    "english": "Logitech",
+    "korean": "로지텍"
+  },
+  {
+    "english": "London",
+    "korean": "런던"
+  },
+  {
+    "english": "Loretta Mester",
+    "korean": "로레타 메스터"
+  },
+  {
+    "english": "Lori Chavez-DeRemer",
+    "korean": "로리 차베스-드레머"
+  },
+  {
+    "english": "Lorie Logan",
+    "korean": "로리 로건"
+  },
+  {
+    "english": "Los Angeles",
+    "korean": "로스앤젤레스"
+  },
+  {
+    "english": "Lowe's",
+    "korean": "로우스"
+  },
+  {
+    "english": "Lucid Group",
+    "korean": "루시드 그룹"
+  },
+  {
+    "english": "Luis Arce",
+    "korean": "루이스 아르세"
+  },
+  {
+    "english": "Luis de Guindos",
+    "korean": "루이스 데 긴도스"
+  },
+  {
+    "english": "Luiz Inácio Lula da Silva",
+    "korean": "루이스 이나시우 룰라 다 시우바"
+  },
+  {
+    "english": "Lululemon",
+    "korean": "룰루레몬"
+  },
+  {
+    "english": "Luminar Technologies",
+    "korean": "루미나 테크놀로지스"
+  },
+  {
+    "english": "LVMH",
+    "korean": "LVMH"
+  },
+  {
+    "english": "Ma Huateng",
+    "korean": "마화텅"
+  },
+  {
+    "english": "Macklem",
+    "korean": "매클럼"
+  },
+  {
+    "english": "Macron",
+    "korean": "마크롱"
+  },
+  {
+    "english": "Madrid",
+    "korean": "마드리드"
+  },
+  {
+    "english": "Maggie Hassan",
+    "korean": "매기 하산"
+  },
+  {
+    "english": "Magna International",
+    "korean": "마그나 인터내셔널"
+  },
+  {
+    "english": "Manila",
+    "korean": "마닐라"
+  },
+  {
+    "english": "Marc Andreessen",
+    "korean": "마크 앤드리슨"
+  },
+  {
+    "english": "Marc Benioff",
+    "korean": "마크 베니오프"
+  },
+  {
+    "english": "Marco Rubio",
+    "korean": "마르코 루비오"
+  },
+  {
+    "english": "Marine Le Pen",
+    "korean": "마린 르펜"
+  },
+  {
+    "english": "Marjorie Taylor Greene",
+    "korean": "마조리 테일러 그린"
+  },
+  {
+    "english": "Mark Carney",
+    "korean": "마크 카니"
+  },
+  {
+    "english": "Mark Rutte",
+    "korean": "마르크 뤼터"
+  },
+  {
+    "english": "Mark Warner",
+    "korean": "마크 워너"
+  },
+  {
+    "english": "Mark Zuckerberg",
+    "korean": "마크 저커버그"
+  },
+  {
+    "english": "Markwayne Mullin",
+    "korean": "마크웨인 멀린"
+  },
+  {
+    "english": "Marriott International",
+    "korean": "메리어트 인터내셔널"
+  },
+  {
+    "english": "Marsh & McLennan",
+    "korean": "마시 앤 맥레넌"
+  },
+  {
+    "english": "Mary Barra",
+    "korean": "메리 바라"
+  },
+  {
+    "english": "Mary Daly",
+    "korean": "메리 데일리"
+  },
+  {
+    "english": "Masayoshi",
+    "korean": "마사요시"
+  },
+  {
+    "english": "Masayoshi Son",
+    "korean": "손정의"
+  },
+  {
+    "english": "Masoud Pezeshkian",
+    "korean": "마수드 페제시키안"
+  },
+  {
+    "english": "Mastercard",
+    "korean": "마스터카드"
+  },
+  {
+    "english": "Matt Gaetz",
+    "korean": "매트 게이츠"
+  },
+  {
+    "english": "Mazda",
+    "korean": "마즈다"
+  },
+  {
+    "english": "McAfee",
+    "korean": "맥아피"
+  },
+  {
+    "english": "McDonald's",
+    "korean": "맥도날드"
+  },
+  {
+    "english": "McKesson",
+    "korean": "맥케슨"
+  },
+  {
+    "english": "MediaTek",
+    "korean": "미디어텍"
+  },
+  {
+    "english": "Meituan",
+    "korean": "메이푼"
+  },
+  {
+    "english": "Melbourne",
+    "korean": "멜버른"
+  },
+  {
+    "english": "Meloni",
+    "korean": "멜로니"
+  },
+  {
+    "english": "MercadoLibre",
+    "korean": "메르카도리브레"
+  },
+  {
+    "english": "Mercedes-Benz Group",
+    "korean": "메르세데스-벤츠 그룹"
+  },
+  {
+    "english": "Merck & Co.",
+    "korean": "머크"
+  },
+  {
+    "english": "Meredith Whitney",
+    "korean": "메러디스 휘트니"
+  },
+  {
+    "english": "Merz",
+    "korean": "메르츠"
+  },
+  {
+    "english": "Meta Platforms",
+    "korean": "메타 플랫폼스"
+  },
+  {
+    "english": "Mette Frederiksen",
+    "korean": "메테 프레데릭센"
+  },
+  {
+    "english": "Mettler-Toledo",
+    "korean": "메틀러 토레도"
+  },
+  {
+    "english": "Mexico City",
+    "korean": "멕시코시티"
+  },
+  {
+    "english": "MGM Resorts",
+    "korean": "MGM 리조트"
+  },
+  {
+    "english": "Miami",
+    "korean": "마이애미"
+  },
+  {
+    "english": "Michael Barr",
+    "korean": "마이클 바"
+  },
+  {
+    "english": "Michael Bloomberg",
+    "korean": "마이클 블룸버그"
+  },
+  {
+    "english": "Michael Dell",
+    "korean": "마이클 델"
+  },
+  {
+    "english": "Michael Saylor",
+    "korean": "마이클 세일러"
+  },
+  {
+    "english": "Michel Barnier",
+    "korean": "미셸 바르니에"
+  },
+  {
+    "english": "Michele Bullock",
+    "korean": "미셸 불럭"
+  },
+  {
+    "english": "Michelle Bowman",
+    "korean": "미셸 보먼"
+  },
+  {
+    "english": "Michelle Bullock",
+    "korean": "미셸 불록"
+  },
+  {
+    "english": "Microchip Technology",
+    "korean": "마이크로칩 테크놀로지"
+  },
+  {
+    "english": "Micron Technology",
+    "korean": "마이크론 테크놀로지"
+  },
+  {
+    "english": "Microsoft",
+    "korean": "마이크로소프트"
+  },
+  {
+    "english": "Mike DeWine",
+    "korean": "마이크 드와인"
+  },
+  {
+    "english": "Mike Johnson",
+    "korean": "마이크 존슨"
+  },
+  {
+    "english": "Mike Novogratz",
+    "korean": "마이크 노보그라츠"
+  },
+  {
+    "english": "Mike Pence",
+    "korean": "마이크 펜스"
+  },
+  {
+    "english": "Mike Pompeo",
+    "korean": "마이크 폼페이오"
+  },
+  {
+    "english": "Mike Rounds",
+    "korean": "마이크 라운즈"
+  },
+  {
+    "english": "Mike Waltz",
+    "korean": "마이크 월츠"
+  },
+  {
+    "english": "Milan",
+    "korean": "밀라노"
+  },
+  {
+    "english": "Minneapolis",
+    "korean": "미니애폴리스"
+  },
+  {
+    "english": "Mira",
+    "korean": "미라"
+  },
+  {
+    "english": "Mira Murati",
+    "korean": "미라 무라티"
+  },
+  {
+    "english": "Mitch McConnell",
+    "korean": "미치 매코널"
+  },
+  {
+    "english": "Mitsubishi UFJ Financial",
+    "korean": "미쓰비시 UFJ 파이낸셜"
+  },
+  {
+    "english": "Mizuho Financial",
+    "korean": "미즈호 파이낸셜"
+  },
+  {
+    "english": "Mobileye",
+    "korean": "모빌아이"
+  },
+  {
+    "english": "Moderna",
+    "korean": "모더나"
+  },
+  {
+    "english": "Modi",
+    "korean": "모디"
+  },
+  {
+    "english": "Mohamed al-Bashir",
+    "korean": "무함마드 알바시르"
+  },
+  {
+    "english": "Mohamed El Erian",
+    "korean": "모하메드 엘에리언"
+  },
+  {
+    "english": "Mohamed El-Erian",
+    "korean": "모하메드 엘에리언"
+  },
+  {
+    "english": "Mohammad Mokhber",
+    "korean": "모하마드 모크베르"
+  },
+  {
+    "english": "Mohammed bin Salman",
+    "korean": "무함마드 빈 살만"
+  },
+  {
+    "english": "Mohammed bin Zayed",
+    "korean": "무함마드 빈 자이드"
+  },
+  {
+    "english": "Monday.com",
+    "korean": "먼데이닷컴"
+  },
+  {
+    "english": "Mondelez International",
+    "korean": "몬델리즈 인터내셔널"
+  },
+  {
+    "english": "MongoDB",
+    "korean": "몽고DB"
+  },
+  {
+    "english": "Monolithic Power Systems",
+    "korean": "모놀리식 파워 시스템즈"
+  },
+  {
+    "english": "Monster Beverage",
+    "korean": "몬스터 베버리지"
+  },
+  {
+    "english": "Montreal",
+    "korean": "몬트리올"
+  },
+  {
+    "english": "Moody's",
+    "korean": "무디스"
+  },
+  {
+    "english": "Moon Jae-in",
+    "korean": "문재인"
+  },
+  {
+    "english": "Moonshot AI",
+    "korean": "문샷 AI"
+  },
+  {
+    "english": "Morgan Stanley",
+    "korean": "모건 스탠리"
+  },
+  {
+    "english": "Moscow",
+    "korean": "모스크바"
+  },
+  {
+    "english": "Motegi",
+    "korean": "모테기"
+  },
+  {
+    "english": "Motorola Solutions",
+    "korean": "모토로라 솔루션"
+  },
+  {
+    "english": "Mukesh Ambani",
+    "korean": "무케시 암바니"
+  },
+  {
+    "english": "Mumbai",
+    "korean": "뭄바이"
+  },
+  {
+    "english": "Musalem",
+    "korean": "무살렘"
+  },
+  {
+    "english": "Musk",
+    "korean": "머스크"
+  },
+  {
+    "english": "Mustafa Suleyman",
+    "korean": "무스타파 술레이만"
+  },
+  {
+    "english": "N. Chandrasekaran",
+    "korean": "N. 찬드라세카란"
+  },
+  {
+    "english": "Nadella",
+    "korean": "나델라"
+  },
+  {
+    "english": "Nagel",
+    "korean": "나겔"
+  },
+  {
+    "english": "Nairobi",
+    "korean": "나이로비"
+  },
+  {
+    "english": "Nakatani",
+    "korean": "나카타니"
+  },
+  {
+    "english": "Nancy Pelosi",
+    "korean": "낸시 펠로시"
+  },
+  {
+    "english": "Narendra",
+    "korean": "나렌드라"
+  },
+  {
+    "english": "Narendra Modi",
+    "korean": "나렌드라 모디"
+  },
+  {
+    "english": "Nashville",
+    "korean": "내슈빌"
+  },
+  {
+    "english": "Nassim Taleb",
+    "korean": "나심 탈레브"
+  },
+  {
+    "english": "Natsuo Yamaguchi",
+    "korean": "야마구치 나쓰오"
+  },
+  {
+    "english": "NatWest",
+    "korean": "냇웨스트"
+  },
+  {
+    "english": "Naver",
+    "korean": "네이버"
+  },
+  {
+    "english": "Nayib Bukele",
+    "korean": "나이브 부켈레"
+  },
+  {
+    "english": "NCSoft",
+    "korean": "엔씨소프트"
+  },
+  {
+    "english": "Nebius",
+    "korean": "네비우스"
+  },
+  {
+    "english": "Neel Kashkari",
+    "korean": "닐 캐시카리"
+  },
+  {
+    "english": "Netanyahu",
+    "korean": "네타냐후"
+  },
+  {
+    "english": "NetApp",
+    "korean": "넷앱"
+  },
+  {
+    "english": "NetEase",
+    "korean": "넷이즈"
+  },
+  {
+    "english": "Netflix",
+    "korean": "넷플릭스"
+  },
+  {
+    "english": "Netmarble",
+    "korean": "넷마블"
+  },
+  {
+    "english": "New Delhi",
+    "korean": "뉴델리"
+  },
+  {
+    "english": "New York",
+    "korean": "뉴욕"
+  },
+  {
+    "english": "Newmont",
+    "korean": "뉴몬트"
+  },
+  {
+    "english": "NextEra Energy",
+    "korean": "넥스트에라 에너지"
+  },
+  {
+    "english": "NFP",
+    "korean": "비농업 고용"
+  },
+  {
+    "english": "Ngozi Okonjo-Iweala",
+    "korean": "응고지 오콘조이웨알라"
+  },
+  {
+    "english": "Nicolás Maduro",
+    "korean": "니콜라스 마두로"
+  },
+  {
+    "english": "Nike",
+    "korean": "나이키"
+  },
+  {
+    "english": "Nikki Haley",
+    "korean": "니키 헤일리"
+  },
+  {
+    "english": "Nintendo",
+    "korean": "닌텐도"
+  },
+  {
+    "english": "Nissan",
+    "korean": "닛산"
+  },
+  {
+    "english": "Norfolk Southern",
+    "korean": "노포크 서던"
+  },
+  {
+    "english": "Northern Trust",
+    "korean": "노던 트러스트"
+  },
+  {
+    "english": "Northrop Grumman",
+    "korean": "노스롭 그루먼"
+  },
+  {
+    "english": "NortonLifeLock",
+    "korean": "노턴라이프록"
+  },
+  {
+    "english": "Nouriel Roubini",
+    "korean": "누리엘 루비니"
+  },
+  {
+    "english": "Novartis",
+    "korean": "노바티스"
+  },
+  {
+    "english": "Novo Nordisk",
+    "korean": "노보 노디스크"
+  },
+  {
+    "english": "Novogratz",
+    "korean": "노보그라츠"
+  },
+  {
+    "english": "Nubank",
+    "korean": "누뱅크"
+  },
+  {
+    "english": "Nucor",
+    "korean": "뉴코"
+  },
+  {
+    "english": "Nutanix",
+    "korean": "뉴타닉스"
+  },
+  {
+    "english": "NVIDIA",
+    "korean": "엔비디아"
+  },
+  {
+    "english": "NXP Semiconductors",
+    "korean": "NXP 반도체"
+  },
+  {
+    "english": "O'Reilly Automotive",
+    "korean": "오라이리 오토모티브"
+  },
+  {
+    "english": "Obama",
+    "korean": "오바마"
+  },
+  {
+    "english": "Occidental Petroleum",
+    "korean": "옥시덴털 페트롤리엄"
+  },
+  {
+    "english": "Oh Se-hoon",
+    "korean": "오세훈"
+  },
+  {
+    "english": "Okta",
+    "korean": "옥타"
+  },
+  {
+    "english": "Ola Källenius",
+    "korean": "올라 칼레니우스"
+  },
+  {
+    "english": "Olaf",
+    "korean": "올라프"
+  },
+  {
+    "english": "Olaf Scholz",
+    "korean": "올라프 숄츠"
+  },
+  {
+    "english": "Olena Zelenska",
+    "korean": "올레나 젤렌스카"
+  },
+  {
+    "english": "Oliver Zipse",
+    "korean": "올리버 집세"
+  },
+  {
+    "english": "ON Semiconductor",
+    "korean": "온세미컨덕터"
+  },
+  {
+    "english": "Onodera",
+    "korean": "오노데라"
+  },
+  {
+    "english": "OPEC",
+    "korean": "OPEC"
+  },
+  {
+    "english": "OPEC+",
+    "korean": "OPEC+"
+  },
+  {
+    "english": "OpenAI",
+    "korean": "OpenAI"
+  },
+  {
+    "english": "Oracle",
+    "korean": "오라클"
+  },
+  {
+    "english": "Osaka",
+    "korean": "오사카"
+  },
+  {
+    "english": "Oslo",
+    "korean": "오슬로"
+  },
+  {
+    "english": "Ottawa",
+    "korean": "오타와"
+  },
+  {
+    "english": "PACCAR",
+    "korean": "파카"
+  },
+  {
+    "english": "Pacific Biosciences",
+    "korean": "퍼시픽 바이오사이언스"
+  },
+  {
+    "english": "Paetongtarn Shinawatra",
+    "korean": "패통탄 치나왓"
+  },
+  {
+    "english": "Palantir Technologies",
+    "korean": "팔란티어 테크놀로지스"
+  },
+  {
+    "english": "Palo Alto Networks",
+    "korean": "팔로 알토 네트웍스"
+  },
+  {
+    "english": "Pam Bondi",
+    "korean": "팸 본디"
+  },
+  {
+    "english": "Pan Gongsheng",
+    "korean": "판궁성"
+  },
+  {
+    "english": "Papa John's",
+    "korean": "파파존스"
+  },
+  {
+    "english": "Paris",
+    "korean": "파리"
+  },
+  {
+    "english": "Park Geun-hye",
+    "korean": "박근혜"
+  },
+  {
+    "english": "Parker-Hannifin",
+    "korean": "파커 하니핀"
+  },
+  {
+    "english": "Pat Gelsinger",
+    "korean": "팻 겔싱어"
+  },
+  {
+    "english": "Patrick Harker",
+    "korean": "패트릭 하커"
+  },
+  {
+    "english": "Patty Murray",
+    "korean": "패티 머리"
+  },
+  {
+    "english": "Paul Graham",
+    "korean": "폴 그레이엄"
+  },
+  {
+    "english": "Paul Kagame",
+    "korean": "폴 카가메"
+  },
+  {
+    "english": "Paul Singer",
+    "korean": "폴 싱어"
+  },
+  {
+    "english": "Paul Tudor Jones",
+    "korean": "폴 튜더 존스"
+  },
+  {
+    "english": "Paychex",
+    "korean": "페이첵스"
+  },
+  {
+    "english": "PayPal",
+    "korean": "페이팔"
+  },
+  {
+    "english": "PBOC",
+    "korean": "중국인민은행"
+  },
+  {
+    "english": "PCE",
+    "korean": "PCE"
+  },
+  {
+    "english": "PDD Holdings",
+    "korean": "PDD 홀딩스"
+  },
+  {
+    "english": "Pearl Abyss",
+    "korean": "펄어비스"
+  },
+  {
+    "english": "Pedro Sánchez",
+    "korean": "페드로 산체스"
+  },
+  {
+    "english": "Peloton",
+    "korean": "펠로톤"
+  },
+  {
+    "english": "Pentagon",
+    "korean": "펜타곤"
+  },
+  {
+    "english": "PepsiCo",
+    "korean": "펩시코"
+  },
+  {
+    "english": "PerkinElmer",
+    "korean": "퍼킨엘머"
+  },
+  {
+    "english": "Perry Warjiyo",
+    "korean": "페리 와르지요"
+  },
+  {
+    "english": "Pete Aguilar",
+    "korean": "피트 아길라르"
+  },
+  {
+    "english": "Pete Buttigieg",
+    "korean": "피트 부티지지"
+  },
+  {
+    "english": "Pete Hegseth",
+    "korean": "피트 헤그세스"
+  },
+  {
+    "english": "Peter Gassner",
+    "korean": "피터 개스너"
+  },
+  {
+    "english": "Peter Lynch",
+    "korean": "피터 린치"
+  },
+  {
+    "english": "Peter Navarro",
+    "korean": "피터 나바로"
+  },
+  {
+    "english": "Peter Rawlinson",
+    "korean": "피터 롤린슨"
+  },
+  {
+    "english": "Peter Thiel",
+    "korean": "피터 틸"
+  },
+  {
+    "english": "Peter Wennink",
+    "korean": "피터 베닝크"
+  },
+  {
+    "english": "Petr Pavel",
+    "korean": "페트르 파벨"
+  },
+  {
+    "english": "PetroChina",
+    "korean": "페트로차이나"
+  },
+  {
+    "english": "Petteri Orpo",
+    "korean": "페테리 오르포"
+  },
+  {
+    "english": "Pfizer",
+    "korean": "화이자"
+  },
+  {
+    "english": "PG&E",
+    "korean": "PG&E"
+  },
+  {
+    "english": "Pham Minh Chinh",
+    "korean": "팜 민찐"
+  },
+  {
+    "english": "Philadelphia",
+    "korean": "필라델피아"
+  },
+  {
+    "english": "Philip Jefferson",
+    "korean": "필립 제퍼슨"
+  },
+  {
+    "english": "Philip Lane",
+    "korean": "필립 레인"
+  },
+  {
+    "english": "Philip Morris International",
+    "korean": "필립 모리스 인터내셔널"
+  },
+  {
+    "english": "Phoenix",
+    "korean": "피닉스"
+  },
+  {
+    "english": "Pichai",
+    "korean": "피차이"
+  },
+  {
+    "english": "Pierre Poilievre",
+    "korean": "피에르 폴리에브"
+  },
+  {
+    "english": "Pierre-Olivier Gourinchas",
+    "korean": "피에르 올리비에 구랭샤"
+  },
+  {
+    "english": "Pinterest",
+    "korean": "핀터레스트"
+  },
+  {
+    "english": "Plaid",
+    "korean": "플레이드"
+  },
+  {
+    "english": "Planet Fitness",
+    "korean": "플래닛 피트니스"
+  },
+  {
+    "english": "Polestar",
+    "korean": "폴스타"
+  },
+  {
+    "english": "Polygon Labs",
+    "korean": "폴리곤 랩스"
+  },
+  {
+    "english": "Porsche",
+    "korean": "포르쉐"
+  },
+  {
+    "english": "POSCO Holdings",
+    "korean": "포스코홀딩스"
+  },
+  {
+    "english": "Powell",
+    "korean": "파월"
+  },
+  {
+    "english": "Prabowo Subianto",
+    "korean": "프라보워 수비안토"
+  },
+  {
+    "english": "Prague",
+    "korean": "프라하"
+  },
+  {
+    "english": "Procter & Gamble",
+    "korean": "프록터 앤드 갬블"
+  },
+  {
+    "english": "Prologis",
+    "korean": "프로로지스"
+  },
+  {
+    "english": "Public Storage",
+    "korean": "퍼블릭 스토리지"
+  },
+  {
+    "english": "Publix",
+    "korean": "퍼블릭스"
+  },
+  {
+    "english": "Puma",
+    "korean": "푸마"
+  },
+  {
+    "english": "Pure Storage",
+    "korean": "퓨어스토리지"
+  },
+  {
+    "english": "Putin",
+    "korean": "푸틴"
+  },
+  {
+    "english": "QatarEnergy",
+    "korean": "카타르에너지"
+  },
+  {
+    "english": "Qorvo",
+    "korean": "코보"
+  },
+  {
+    "english": "Qualcomm",
+    "korean": "퀄컴"
+  },
+  {
+    "english": "Rand Paul",
+    "korean": "랜드 폴"
+  },
+  {
+    "english": "Raphael Bostic",
+    "korean": "라파엘 보스틱"
+  },
+  {
+    "english": "Raphael Warnock",
+    "korean": "라파엘 워녹"
+  },
+  {
+    "english": "Rashida Tlaib",
+    "korean": "라시다 틀라이브"
+  },
+  {
+    "english": "Ray Dalio",
+    "korean": "레이 달리오"
+  },
+  {
+    "english": "Razer",
+    "korean": "레이저"
+  },
+  {
+    "english": "Realty Income",
+    "korean": "리얼티 인컴"
+  },
+  {
+    "english": "Recep Tayyip Erdoğan",
+    "korean": "레제프 타이이프 에르도안"
+  },
+  {
+    "english": "Recruit Holdings",
+    "korean": "리크루트 홀딩스"
+  },
+  {
+    "english": "Reddit",
+    "korean": "레딧"
+  },
+  {
+    "english": "Reed Hastings",
+    "korean": "리드 헤이스팅스"
+  },
+  {
+    "english": "Regeneron Pharmaceuticals",
+    "korean": "리제네론 파마슈티컬스"
+  },
+  {
+    "english": "Reid Hoffman",
+    "korean": "리드 호프먼"
+  },
+  {
+    "english": "Rene Haas",
+    "korean": "르네 하스"
+  },
+  {
+    "english": "Renesas Electronics",
+    "korean": "르네사스 일렉트로닉스"
+  },
+  {
+    "english": "Republic Services",
+    "korean": "리퍼블릭 서비스"
+  },
+  {
+    "english": "ResMed",
+    "korean": "레즈메드"
+  },
+  {
+    "english": "Restaurant Brands International",
+    "korean": "레스토랑 브랜드 인터내셔널"
+  },
+  {
+    "english": "Revolut",
+    "korean": "레볼루트"
+  },
+  {
+    "english": "Rex Tillerson",
+    "korean": "렉스 틸러슨"
+  },
+  {
+    "english": "RH",
+    "korean": "RH"
+  },
+  {
+    "english": "Rhee Chang-yong",
+    "korean": "이창용"
+  },
+  {
+    "english": "Ri Son Gwon",
+    "korean": "리선권"
+  },
+  {
+    "english": "Ric Grenell",
+    "korean": "릭 그레넬"
+  },
+  {
+    "english": "Richard Liu",
+    "korean": "리처드 류"
+  },
+  {
+    "english": "Rick Scott",
+    "korean": "릭 스콧"
+  },
+  {
+    "english": "Rio Tinto",
+    "korean": "리오 틴토"
+  },
+  {
+    "english": "Ripple Labs",
+    "korean": "리플 랩스"
+  },
+  {
+    "english": "Rishi Sunak",
+    "korean": "리시 수낙"
+  },
+  {
+    "english": "Rivian",
+    "korean": "리비안"
+  },
+  {
+    "english": "Riyadh",
+    "korean": "리야드"
+  },
+  {
+    "english": "RJ Scaringe",
+    "korean": "RJ 스캐린지"
+  },
+  {
+    "english": "Rob Walton",
+    "korean": "롭 월튼"
+  },
+  {
+    "english": "Robert F. Kennedy Jr.",
+    "korean": "로버트 F. 케네디 주니어"
+  },
+  {
+    "english": "Robert Fico",
+    "korean": "로베르트 피초"
+  },
+  {
+    "english": "Robert Habeck",
+    "korean": "로베르트 하베크"
+  },
+  {
+    "english": "Robert Lighthizer",
+    "korean": "로버트 라이트하이저"
+  },
+  {
+    "english": "Roberta Metsola",
+    "korean": "로베르타 메촐라"
+  },
+  {
+    "english": "Robin Li",
+    "korean": "로빈 리"
+  },
+  {
+    "english": "Robinhood",
+    "korean": "로빈후드"
+  },
+  {
+    "english": "Roblox",
+    "korean": "로블록스"
+  },
+  {
+    "english": "Roche",
+    "korean": "로슈"
+  },
+  {
+    "english": "Roku",
+    "korean": "로쿠"
+  },
+  {
+    "english": "Rome",
+    "korean": "로마"
+  },
+  {
+    "english": "Ron DeSantis",
+    "korean": "론 디샌티스"
+  },
+  {
+    "english": "Ron Johnson",
+    "korean": "론 존슨"
+  },
+  {
+    "english": "Roper Technologies",
+    "korean": "로퍼 테크놀로지스"
+  },
+  {
+    "english": "Ross Stores",
+    "korean": "로스 스토어"
+  },
+  {
+    "english": "Roubini",
+    "korean": "루비니"
+  },
+  {
+    "english": "Royal Caribbean Group",
+    "korean": "로얄 캐리비안 그룹"
+  },
+  {
+    "english": "RTX Corporation",
+    "korean": "RTX"
+  },
+  {
+    "english": "Rubio",
+    "korean": "루비오"
+  },
+  {
+    "english": "Russell Vought",
+    "korean": "러셀 보트"
+  },
+  {
+    "english": "Ryanair",
+    "korean": "라이언에어"
+  },
+  {
+    "english": "Ryozo Himino",
+    "korean": "히미노 료조"
+  },
+  {
+    "english": "S&P Global",
+    "korean": "S&P 글로벌"
+  },
+  {
+    "english": "Safra Catz",
+    "korean": "사프라 카츠"
+  },
+  {
+    "english": "Sainsbury's",
+    "korean": "세인즈버리"
+  },
+  {
+    "english": "Salesforce",
+    "korean": "세일즈포스"
+  },
+  {
+    "english": "Sam Altman",
+    "korean": "샘 알트먼"
+  },
+  {
+    "english": "Sam Bankman-Fried",
+    "korean": "샘 뱅크먼프리드"
+  },
+  {
+    "english": "Samsung Biologics",
+    "korean": "삼성바이오로직스"
+  },
+  {
+    "english": "Samsung Electronics",
+    "korean": "삼성전자"
+  },
+  {
+    "english": "San Diego",
+    "korean": "샌디에이고"
+  },
+  {
+    "english": "San Francisco",
+    "korean": "샌프란시스코"
+  },
+  {
+    "english": "Sanae Takaichi",
+    "korean": "다카이치 사나에"
+  },
+  {
+    "english": "Sanjay Malhotra",
+    "korean": "산제이 말호트라"
+  },
+  {
+    "english": "Sanjay Mehrotra",
+    "korean": "산제이 메로트라"
+  },
+  {
+    "english": "Sanofi",
+    "korean": "사노피"
+  },
+  {
+    "english": "Santiago",
+    "korean": "산티아고"
+  },
+  {
+    "english": "São Paulo",
+    "korean": "상파울루"
+  },
+  {
+    "english": "SAP",
+    "korean": "SAP"
+  },
+  {
+    "english": "Sarepta Therapeutics",
+    "korean": "사렙타 테라퓨틱스"
+  },
+  {
+    "english": "Satoshi Nakamoto",
+    "korean": "사토시 나카모토"
+  },
+  {
+    "english": "Satya",
+    "korean": "사티아"
+  },
+  {
+    "english": "Satya Nadella",
+    "korean": "사티아 나델라"
+  },
+  {
+    "english": "Saudi Aramco",
+    "korean": "사우디 아람코"
+  },
+  {
+    "english": "Schnabel",
+    "korean": "슈나벨"
+  },
+  {
+    "english": "Schneider Electric",
+    "korean": "슈나이더 일렉트릭"
+  },
+  {
+    "english": "Scholz",
+    "korean": "숄츠"
+  },
+  {
+    "english": "Schroders",
+    "korean": "슈로더"
+  },
+  {
+    "english": "Schwarzman",
+    "korean": "슈워츠먼"
+  },
+  {
+    "english": "Scott Bessent",
+    "korean": "스콧 베센트"
+  },
+  {
+    "english": "Scott Minerd",
+    "korean": "스콧 미너드"
+  },
+  {
+    "english": "Scott Turner",
+    "korean": "스콧 터너"
+  },
+  {
+    "english": "Sea Limited",
+    "korean": "씨"
+  },
+  {
+    "english": "Seagate",
+    "korean": "씨게이트"
+  },
+  {
+    "english": "Seagen",
+    "korean": "시젠"
+  },
+  {
+    "english": "Sean Duffy",
+    "korean": "션 더피"
+  },
+  {
+    "english": "Seattle",
+    "korean": "시애틀"
+  },
+  {
+    "english": "Seiichi Eto",
+    "korean": "에토 세이이치"
+  },
+  {
+    "english": "Seiko Noda",
+    "korean": "노다 세이코"
+  },
+  {
+    "english": "Sempra",
+    "korean": "셈프라"
+  },
+  {
+    "english": "SentinelOne",
+    "korean": "센티넬원"
+  },
+  {
+    "english": "Seoul",
+    "korean": "서울"
+  },
+  {
+    "english": "Sergei Lavrov",
+    "korean": "세르게이 라브로프"
+  },
+  {
+    "english": "Sergey Brin",
+    "korean": "세르게이 브린"
+  },
+  {
+    "english": "Sergey Lavrov",
+    "korean": "세르게이 라브로프"
+  },
+  {
+    "english": "Sergio Mattarella",
+    "korean": "세르조 마타렐라"
+  },
+  {
+    "english": "ServiceNow",
+    "korean": "서비스나우"
+  },
+  {
+    "english": "Seth Klarman",
+    "korean": "세스 클라만"
+  },
+  {
+    "english": "Sethaput Suthiwartnarueput",
+    "korean": "세타풋 수티와르트나루에풋"
+  },
+  {
+    "english": "Shake Shack",
+    "korean": "쉑쉑"
+  },
+  {
+    "english": "Shaktikanta Das",
+    "korean": "샥티칸타 다스"
+  },
+  {
+    "english": "Shanghai",
+    "korean": "상하이"
+  },
+  {
+    "english": "Shantanu Narayen",
+    "korean": "샨타누 나라옌"
+  },
+  {
+    "english": "Shehbaz Sharif",
+    "korean": "셰바즈 샤리프"
+  },
+  {
+    "english": "Shell",
+    "korean": "쉘"
+  },
+  {
+    "english": "Shenzhen",
+    "korean": "선전"
+  },
+  {
+    "english": "Sherwin-Williams",
+    "korean": "셔윈-윌리엄스"
+  },
+  {
+    "english": "Sheryl Sandberg",
+    "korean": "셰릴 샌드버그"
+  },
+  {
+    "english": "Shigeru Ishiba",
+    "korean": "이시바 시게루"
+  },
+  {
+    "english": "Shinhan Financial Group",
+    "korean": "신한금융그룹"
+  },
+  {
+    "english": "Shinichi Uchida",
+    "korean": "우치다 신이치"
+  },
+  {
+    "english": "Shinzo Abe",
+    "korean": "아베 신조"
+  },
+  {
+    "english": "Shopify",
+    "korean": "쇼피파이"
+  },
+  {
+    "english": "Shou",
+    "korean": "쇼우"
+  },
+  {
+    "english": "Siemens",
+    "korean": "지멘스"
+  },
+  {
+    "english": "Silicon Labs",
+    "korean": "실리콘 랩스"
+  },
+  {
+    "english": "Silicon Valley",
+    "korean": "실리콘밸리"
+  },
+  {
+    "english": "Simon Property Group",
+    "korean": "사이먼 프로퍼티 그룹"
+  },
+  {
+    "english": "Singapore",
+    "korean": "싱가포르"
+  },
+  {
+    "english": "Singer",
+    "korean": "싱어"
+  },
+  {
+    "english": "SK Hynix",
+    "korean": "SK하이닉스"
+  },
+  {
+    "english": "SK Telecom",
+    "korean": "SK텔레콤"
+  },
+  {
+    "english": "Skyworks Solutions",
+    "korean": "스카이웍스 솔루션즈"
+  },
+  {
+    "english": "SM Entertainment",
+    "korean": "SM엔터테인먼트"
+  },
+  {
+    "english": "SMIC",
+    "korean": "SMIC"
+  },
+  {
+    "english": "Snap",
+    "korean": "스냅"
+  },
+  {
+    "english": "Snowflake",
+    "korean": "스노우플레이크"
+  },
+  {
+    "english": "SoFi Technologies",
+    "korean": "소파이 테크놀로지스"
+  },
+  {
+    "english": "SoftBank Group",
+    "korean": "소프트뱅크 그룹"
+  },
+  {
+    "english": "Solana Labs",
+    "korean": "솔라나 랩스"
+  },
+  {
+    "english": "Sony",
+    "korean": "소니"
+  },
+  {
+    "english": "Soros",
+    "korean": "소로스"
+  },
+  {
+    "english": "Southern Company",
+    "korean": "서던 컴퍼니"
+  },
+  {
+    "english": "Southwest Airlines",
+    "korean": "사우스웨스트 항공"
+  },
+  {
+    "english": "SpaceX",
+    "korean": "스페이스X"
+  },
+  {
+    "english": "Spencer Cox",
+    "korean": "스펜서 콕스"
+  },
+  {
+    "english": "Splunk",
+    "korean": "스플렁크"
+  },
+  {
+    "english": "Spotify",
+    "korean": "스포티파이"
+  },
+  {
+    "english": "Standard Chartered",
+    "korean": "스탠다드 차타드"
+  },
+  {
+    "english": "Stanley Druckenmiller",
+    "korean": "스탠리 드러켄밀러"
+  },
+  {
+    "english": "Starbucks",
+    "korean": "스타벅스"
+  },
+  {
+    "english": "Starmer",
+    "korean": "스타머"
+  },
+  {
+    "english": "State Bank of India",
+    "korean": "인도국립은행"
+  },
+  {
+    "english": "State Street",
+    "korean": "스테이트 스트리트"
+  },
+  {
+    "english": "Stefan Quandt",
+    "korean": "슈테판 크반트"
+  },
+  {
+    "english": "Stellantis",
+    "korean": "스텔란티스"
+  },
+  {
+    "english": "Stéphane Bancel",
+    "korean": "스테판 방셀"
+  },
+  {
+    "english": "Stephen Miller",
+    "korean": "스티븐 밀러"
+  },
+  {
+    "english": "Stephen Schwarzman",
+    "korean": "스티븐 슈워츠먼"
+  },
+  {
+    "english": "Steve Cohen",
+    "korean": "스티브 코언"
+  },
+  {
+    "english": "Steve Scalise",
+    "korean": "스티브 스칼리즈"
+  },
+  {
+    "english": "Steve Wozniak",
+    "korean": "스티브 워즈니악"
+  },
+  {
+    "english": "STMicroelectronics",
+    "korean": "ST마이크로일렉트로닉스"
+  },
+  {
+    "english": "Stockholm",
+    "korean": "스톡홀름"
+  },
+  {
+    "english": "Axios",
+    "korean": "악시오스"
+  },
+  {
+    "english": "Mojtaba Khamenei",
+    "korean": "모즈타바 하마네이"
+  },
+  {
+    "english": "Khamenei",
+    "korean": "하마네이"
+  },
+  {
+    "english": "Stripe",
+    "korean": "스트라이프"
+  },
+  {
+    "english": "Stryker",
+    "korean": "스트라이커"
+  },
+  {
+    "english": "Subaru",
+    "korean": "스바루"
+  },
+  {
+    "english": "Suga",
+    "korean": "스가"
+  },
+  {
+    "english": "Suga Yoshihide",
+    "korean": "스가 요시히데"
+  },
+  {
+    "english": "Sumitomo Mitsui Financial",
+    "korean": "미쓰이 스미토모 파이낸셜"
+  },
+  {
+    "english": "Sundar",
+    "korean": "순다르"
+  },
+  {
+    "english": "Sundar Pichai",
+    "korean": "순다르 피차이"
+  },
+  {
+    "english": "Super Micro Computer",
+    "korean": "슈퍼 마이크로 컴퓨터"
+  },
+  {
+    "english": "Susan Collins",
+    "korean": "수전 콜린스"
+  },
+  {
+    "english": "Susanne Klatten",
+    "korean": "수잔 클라텐"
+  },
+  {
+    "english": "Susie Wiles",
+    "korean": "수지 와일스"
+  },
+  {
+    "english": "Suzuki",
+    "korean": "스즈키"
+  },
+  {
+    "english": "Sweetgreen",
+    "korean": "스위트그린"
+  },
+  {
+    "english": "Sydney",
+    "korean": "시드니"
+  },
+  {
+    "english": "Synchrony Financial",
+    "korean": "싱크로니 파이낸셜"
+  },
+  {
+    "english": "Synopsys",
+    "korean": "시놉시스"
+  },
+  {
+    "english": "Sysco",
+    "korean": "시스코"
+  },
+  {
+    "english": "T-Mobile US",
+    "korean": "T-모바일 US"
+  },
+  {
+    "english": "T. Rowe Price",
+    "korean": "T. 로우 프라이스"
+  },
+  {
+    "english": "Tadashi Yanai",
+    "korean": "야나이 다다시"
+  },
+  {
+    "english": "Taipei",
+    "korean": "타이베이"
+  },
+  {
+    "english": "Taiwan Semiconductor Manufacturing",
+    "korean": "TSMC"
+  },
+  {
+    "english": "Taiwan Semiconductor Manufacturing Company",
+    "korean": "TSMC"
+  },
+  {
+    "english": "Takaichi",
+    "korean": "다카이치"
+  },
+  {
+    "english": "Takeshi Iwaya",
+    "korean": "이와야 다케시"
+  },
+  {
+    "english": "Tamim bin Hamad Al Thani",
+    "korean": "타밈 빈 하마드 알타니"
+  },
+  {
+    "english": "Target",
+    "korean": "타겟"
+  },
+  {
+    "english": "Taro Aso",
+    "korean": "아소 다로"
+  },
+  {
+    "english": "Taro Kono",
+    "korean": "고노 타로"
+  },
+  {
+    "english": "Tata Consultancy Services",
+    "korean": "타타 컨설턴시 서비스"
+  },
+  {
+    "english": "Tate Reeves",
+    "korean": "테이트 리브스"
+  },
+  {
+    "english": "Taur Matan Ruak",
+    "korean": "타우르 마탄 루악"
+  },
+  {
+    "english": "TD Ameritrade",
+    "korean": "TD 아메리트레이드"
+  },
+  {
+    "english": "Ted Cruz",
+    "korean": "테드 크루즈"
+  },
+  {
+    "english": "Tedros Adhanom Ghebreyesus",
+    "korean": "테워드로스 아드하놈 거브러여수스"
+  },
+  {
+    "english": "Tel Aviv",
+    "korean": "텔아비브"
+  },
+  {
+    "english": "Teladoc Health",
+    "korean": "텔라닥 헬스"
+  },
+  {
+    "english": "Teledyne Technologies",
+    "korean": "텔레다인 테크놀로지스"
+  },
+  {
+    "english": "Tencent",
+    "korean": "텐센트"
+  },
+  {
+    "english": "Tepper",
+    "korean": "테퍼"
+  },
+  {
+    "english": "Tesco",
+    "korean": "테스코"
+  },
+  {
+    "english": "Tesla",
+    "korean": "테슬라"
+  },
+  {
+    "english": "Tether",
+    "korean": "테더"
+  },
+  {
+    "english": "Texas Instruments",
+    "korean": "텍사스 인스트루먼트"
+  },
+  {
+    "english": "Texas Roadhouse",
+    "korean": "텍사스 로드하우스"
+  },
+  {
+    "english": "Thermo Fisher Scientific",
+    "korean": "써모 피셔 사이언티픽"
+  },
+  {
+    "english": "Thom Tillis",
+    "korean": "톰 틸리스"
+  },
+  {
+    "english": "Thomas Barkin",
+    "korean": "토머스 바킨"
+  },
+  {
+    "english": "Tiff Macklem",
+    "korean": "티프 매클럼"
+  },
+  {
+    "english": "Tim Cook",
+    "korean": "팀 쿡"
+  },
+  {
+    "english": "Tim Scott",
+    "korean": "팀 스콧"
+  },
+  {
+    "english": "Tina Smith",
+    "korean": "티나 스미스"
+  },
+  {
+    "english": "TJX Companies",
+    "korean": "TJX 컴퍼니즈"
+  },
+  {
+    "english": "Tô Lâm",
+    "korean": "또 럼"
+  },
+  {
+    "english": "Toast",
+    "korean": "토스트"
+  },
+  {
+    "english": "Tokyo",
+    "korean": "도쿄"
+  },
+  {
+    "english": "Tom Barkin",
+    "korean": "톰 바킨"
+  },
+  {
+    "english": "Tom Cotton",
+    "korean": "톰 코튼"
+  },
+  {
+    "english": "Tom Emmer",
+    "korean": "톰 에머"
+  },
+  {
+    "english": "Tom Homan",
+    "korean": "톰 호먼"
+  },
+  {
+    "english": "Tommy Tuberville",
+    "korean": "토미 튜버빌"
+  },
+  {
+    "english": "Toronto",
+    "korean": "토론토"
+  },
+  {
+    "english": "Toshimitsu Motegi",
+    "korean": "모테기 도시미쓰"
+  },
+  {
+    "english": "TotalEnergies",
+    "korean": "토탈에너지스"
+  },
+  {
+    "english": "Toyota",
+    "korean": "토요타"
+  },
+  {
+    "english": "Trend Micro",
+    "korean": "트렌드마이크로"
+  },
+  {
+    "english": "Trezor",
+    "korean": "트레저"
+  },
+  {
+    "english": "Trump",
+    "korean": "트럼프"
+  },
+  {
+    "english": "TSMC",
+    "korean": "TSMC"
+  },
+  {
+    "english": "Tulsi Gabbard",
+    "korean": "털시 개버드"
+  },
+  {
+    "english": "Twilio",
+    "korean": "트윌리오"
+  },
+  {
+    "english": "Tyler Winklevoss",
+    "korean": "타일러 윙클보스"
+  },
+  {
+    "english": "Uber Technologies",
+    "korean": "우버 테크놀로지스"
+  },
+  {
+    "english": "UBS",
+    "korean": "UBS"
+  },
+  {
+    "english": "Ueda",
+    "korean": "우에다"
+  },
+  {
+    "english": "Ueda Kazuo",
+    "korean": "우에다 가즈오"
+  },
+  {
+    "english": "Ulf Kristersson",
+    "korean": "울프 크리스테르손"
+  },
+  {
+    "english": "UMC",
+    "korean": "UMC"
+  },
+  {
+    "english": "Under Armour",
+    "korean": "언더아머"
+  },
+  {
+    "english": "Unilever",
+    "korean": "유니레버"
+  },
+  {
+    "english": "Union Pacific",
+    "korean": "유니온 퍼시픽"
+  },
+  {
+    "english": "Uniqlo",
+    "korean": "유니클로"
+  },
+  {
+    "english": "United Airlines",
+    "korean": "유나이티드 항공"
+  },
+  {
+    "english": "United Parcel Service",
+    "korean": "UPS"
+  },
+  {
+    "english": "UnitedHealth Group",
+    "korean": "유나이티드헬스 그룹"
+  },
+  {
+    "english": "Unity Software",
+    "korean": "유니티 소프트웨어"
+  },
+  {
+    "english": "Upstart",
+    "korean": "업스타트"
+  },
+  {
+    "english": "Ursula",
+    "korean": "우르줄라"
+  },
+  {
+    "english": "Ursula von der Leyen",
+    "korean": "우르줄라 폰데어라이엔"
+  },
+  {
+    "english": "Vale",
+    "korean": "발레"
+  },
+  {
+    "english": "Valve",
+    "korean": "밸브"
+  },
+  {
+    "english": "Vance",
+    "korean": "밴스"
+  },
+  {
+    "english": "Vancouver",
+    "korean": "밴쿠버"
+  },
+  {
+    "english": "Vanguard",
+    "korean": "뱅가드"
+  },
+  {
+    "english": "Veeva Systems",
+    "korean": "비바 시스템즈"
+  },
+  {
+    "english": "Velodyne Lidar",
+    "korean": "벨로다인 라이다"
+  },
+  {
+    "english": "Verizon",
+    "korean": "버라이즌"
+  },
+  {
+    "english": "Vertex Pharmaceuticals",
+    "korean": "버텍스 파마슈티컬스"
+  },
+  {
+    "english": "Vici Properties",
+    "korean": "비치 프로퍼티"
+  },
+  {
+    "english": "Vienna",
+    "korean": "빈"
+  },
+  {
+    "english": "Viktor Orbán",
+    "korean": "빅토르 오르반"
+  },
+  {
+    "english": "Visa",
+    "korean": "비자"
+  },
+  {
+    "english": "Visteon",
+    "korean": "비스테온"
+  },
+  {
+    "english": "Vitalik Buterin",
+    "korean": "비탈릭 부테린"
+  },
+  {
+    "english": "Viva Republica",
+    "korean": "비바리퍼블리카"
+  },
+  {
+    "english": "Vivek Ramaswamy",
+    "korean": "비벡 라마스와미"
+  },
+  {
+    "english": "Vladimir Putin",
+    "korean": "블라디미르 푸틴"
+  },
+  {
+    "english": "Volkswagen",
+    "korean": "폭스바겐"
+  },
+  {
+    "english": "Volodymyr",
+    "korean": "볼로디미르"
+  },
+  {
+    "english": "Volodymyr Zelenskyy",
+    "korean": "볼로디미르 젤렌스키"
+  },
+  {
+    "english": "Volvo Cars",
+    "korean": "볼보자동차"
+  },
+  {
+    "english": "Walgreens Boots Alliance",
+    "korean": "월그린 부츠 얼라이언스"
+  },
+  {
+    "english": "Wall Street",
+    "korean": "월스트리트"
+  },
+  {
+    "english": "Waller",
+    "korean": "월러"
+  },
+  {
+    "english": "Walmart",
+    "korean": "월마트"
+  },
+  {
+    "english": "Wang Huning",
+    "korean": "왕후닝"
+  },
+  {
+    "english": "Wang Yi",
+    "korean": "왕이"
+  },
+  {
+    "english": "Warner bros",
+    "korean": "워너 브라더스"
+  },
+  {
+    "english": "Warren Buffett",
+    "korean": "워렌 버핏"
+  },
+  {
+    "english": "Warsaw",
+    "korean": "바르샤바"
+  },
+  {
+    "english": "Washington D.C.",
+    "korean": "워싱턴 D.C."
+  },
+  {
+    "english": "Waste Management",
+    "korean": "웨이스트 매니지먼트"
+  },
+  {
+    "english": "Wayfair",
+    "korean": "웨이페어"
+  },
+  {
+    "english": "Waymo",
+    "korean": "웨이모"
+  },
+  {
+    "english": "Wells Fargo",
+    "korean": "웰스 파고"
+  },
+  {
+    "english": "Welltower",
+    "korean": "웰타워"
+  },
+  {
+    "english": "Wen Jiabao",
+    "korean": "원자바오"
+  },
+  {
+    "english": "Wendy's",
+    "korean": "웬디스"
+  },
+  {
+    "english": "Wes Moore",
+    "korean": "웨스 무어"
+  },
+  {
+    "english": "Western Digital",
+    "korean": "웨스턴 디지털"
+  },
+  {
+    "english": "White House",
+    "korean": "백악관"
+  },
+  {
+    "english": "Wilbur Ross",
+    "korean": "윌버 로스"
+  },
+  {
+    "english": "William Burns",
+    "korean": "윌리엄 번스"
+  },
+  {
+    "english": "William Li",
+    "korean": "윌리엄 리"
+  },
+  {
+    "english": "Williams-Sonoma",
+    "korean": "윌리엄스 소노마"
+  },
+  {
+    "english": "Wolfspeed",
+    "korean": "울프스피드"
+  },
+  {
+    "english": "Woolworths",
+    "korean": "울워스"
+  },
+  {
+    "english": "World Bank",
+    "korean": "세계은행"
+  },
+  {
+    "english": "WTO",
+    "korean": "WTO"
+  },
+  {
+    "english": "xAI",
+    "korean": "xAI"
+  },
+  {
+    "english": "Xi Jinping",
+    "korean": "시진핑"
+  },
+  {
+    "english": "Xiaomi",
+    "korean": "샤오미"
+  },
+  {
+    "english": "Xpeng",
+    "korean": "샤오펑"
+  },
+  {
+    "english": "Yamaguchi",
+    "korean": "야마구치"
+  },
+  {
+    "english": "Yann LeCun",
+    "korean": "얀 르쿤"
+  },
+  {
+    "english": "Yellen",
+    "korean": "옐런"
+  },
+  {
+    "english": "YG Entertainment",
+    "korean": "YG엔터테인먼트"
+  },
+  {
+    "english": "Yi Gang",
+    "korean": "이강"
+  },
+  {
+    "english": "Yoav Gallant",
+    "korean": "요아브 갈란트"
+  },
+  {
+    "english": "Yoon Suk-yeol",
+    "korean": "윤석열"
+  },
+  {
+    "english": "Yoshihide Suga",
+    "korean": "스가 요시히데"
+  },
+  {
+    "english": "Yoshihiko Noda",
+    "korean": "노다 요시히코"
+  },
+  {
+    "english": "Yoshimasa Hayashi",
+    "korean": "하야시 요시마사"
+  },
+  {
+    "english": "Yuga Labs",
+    "korean": "유가 랩스"
+  },
+  {
+    "english": "Yum! Brands",
+    "korean": "얌! 브랜드"
+  },
+  {
+    "english": "Zaslav",
+    "korean": "자슬라프"
+  },
+  {
+    "english": "Zelensky",
+    "korean": "젤렌스키"
+  },
+  {
+    "english": "Zelenskyy",
+    "korean": "젤렌스키"
+  },
+  {
+    "english": "Zhang Yiming",
+    "korean": "장이밍"
+  },
+  {
+    "english": "Zhao Leji",
+    "korean": "자오러지"
+  },
+  {
+    "english": "Zimmer Biomet",
+    "korean": "짐머 바이오메트"
+  },
+  {
+    "english": "Zoetis",
+    "korean": "조에티스"
+  },
+  {
+    "english": "Zoom",
+    "korean": "줌"
+  },
+  {
+    "english": "Zoox",
+    "korean": "죽스"
+  },
+  {
+    "english": "Zscaler",
+    "korean": "지스케일러"
+  },
+  {
+    "english": "Zuckerberg",
+    "korean": "저커버그"
+  },
+  {
+    "english": "Zurich",
+    "korean": "취리히"
+  }
+]
